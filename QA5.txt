@@ -1,0 +1,697 @@
+GROUP 5 - PERFORMANCE ENGINEERING & TESTING
+Multiple Choice Questions by Topic and Presenter
+
+================================================================================
+SECTION 1: INTRODUCTION & THEORETICAL FOUNDATION
+================================================================================
+
+Q1. What is the primary focus of Performance Engineering (PE)?
+A) Writing code faster
+B) Systematic application of scientific principles to ensure performance objectives
+C) Reducing development costs
+D) Only testing functional correctness
+
+Answer: B
+Explanation: PE represents the systematic application of scientific and quantitative principles to ensure that software systems meet defined performance objectives across all lifecycle stages.
+
+Q2. According to the presentation, what has performance transitioned into?
+A) A post-deployment task
+B) A business-critical obligation
+C) A testing-only concern
+D) An optional feature
+
+Answer: B
+Explanation: Performance has transitioned from being an optimization goal to a business-critical obligation, directly influencing user satisfaction, system trust, and brand credibility.
+
+Q3. Which standard aligns with QA for predictable quality outcomes?
+A) GDPR
+B) HIPAA only
+C) PCI-DSS
+D) ISO 9001 and IEEE 730
+
+Answer: D
+Explanation: By aligning QA with ISO 9001 and IEEE 730 principles, organizations ensure predictable quality outcomes.
+
+Q4. What is the theoretical foundation for the framework presented?
+A) Waterfall methodology
+B) Lean manufacturing
+C) David Kung's Agile Unified Methodology (2013)
+D) Six Sigma
+
+Answer: C
+Explanation: The framework is grounded in David Kung's Agile Unified Methodology (2013), integrating design-level quality modelling with runtime performance validation.
+
+Q5. What does ISO/IEC 25010 address?
+A) Documentation standards
+B) Security testing only
+C) Both functional and non-functional validation
+D) Only functional validation
+
+Answer: C
+Explanation: ISO/IEC 25010 encompasses both functional validation (ensuring correctness) and non-functional validation (ensuring performance, reliability, and scalability).
+
+================================================================================
+SECTION 2: PERFORMANCE ENGINEERING INTEGRATION WITH QA
+================================================================================
+
+Q6. What is the core principle of Performance Engineering?
+A) Performance should be added at the end
+B) Performance only matters in production
+C) Performance is optional
+D) Performance must be architected, not appended
+
+Answer: D
+Explanation: Kung (2013) emphasized designing software with performance as an inherent attribute rather than an afterthought.
+
+Q7. When should performance checkpoints be integrated?
+A) After production release
+B) During testing phase only
+C) Throughout all lifecycle stages
+D) Only at deployment
+
+Answer: C
+Explanation: Performance Engineering is integrated across all lifecycle stages: requirements definition, architectural modeling, implementation profiling, QA testing, and operational monitoring.
+
+Q8. What does the Shift-Left approach in performance testing mean?
+A) Only testing in production
+B) Delaying testing until after release
+C) Introducing performance testing during design and coding phases
+D) Moving testing to the right side of the timeline
+
+Answer: C
+Explanation: The Shift-Left approach introduces performance testing during design and coding phases rather than post-release validation, minimizing downstream risk.
+
+Q9. By what percentage can early detection of performance issues reduce remediation costs?
+A) 90%
+B) 70%
+C) 30%
+D) 50%
+
+Answer: B
+Explanation: Early detection of performance issues reduces remediation costs by up to 70%, translating directly to improved development efficiency and ROI.
+
+Q10. What type of monitoring provides real-time telemetry for predictive diagnostics?
+A) Application performance monitoring (APM) tools
+B) Manual monitoring
+C) User feedback
+D) Log files only
+
+Answer: A
+Explanation: APM tools such as Grafana, Dynatrace, and New Relic provide real-time telemetry for predictive diagnostics.
+
+================================================================================
+SECTION 3: PERFORMANCE TESTING FUNDAMENTALS
+================================================================================
+
+Q11. What does performance testing primarily evaluate?
+A) System responsiveness, scalability, and stability under varying workloads
+B) User interface design
+C) Documentation quality
+D) Code syntax
+
+Answer: A
+Explanation: Performance testing evaluates system responsiveness, scalability, and stability under varying workloads.
+
+Q12. Which type of testing validates performance under expected user load?
+A) Endurance Testing
+B) Stress Testing
+C) Spike Testing
+D) Load Testing
+
+Answer: D
+Explanation: Load Testing validates performance under expected user load.
+
+Q13. What is the purpose of Stress Testing?
+A) Push beyond design limits to find breaking points
+B) Test user interface
+C) Test normal conditions
+D) Check documentation
+
+Answer: A
+Explanation: Stress Testing pushes systems beyond design limits to find breaking points.
+
+Q14. Which testing type measures performance when scaling systems?
+A) Unit Testing
+B) Regression Testing
+C) Integration Testing
+D) Scalability Testing
+
+Answer: D
+Explanation: Scalability Testing measures performance when scaling systems.
+
+Q15. What does Endurance Testing ensure?
+A) Fast startup time
+B) Color accuracy
+C) Stability over long durations
+D) Quick shutdown
+
+Answer: C
+Explanation: Endurance Testing ensures stability over long durations.
+
+================================================================================
+SECTION 4: PERFORMANCE METRICS & KPIs
+================================================================================
+
+Q16. Which metric measures the system's reaction speed per request?
+A) Error Percentage
+B) Response Time
+C) CPU Usage
+D) Throughput
+
+Answer: B
+Explanation: Response Time measures the system's reaction speed per request.
+
+Q17. What does Throughput measure?
+A) Test cases written
+B) Lines of code
+C) Transactions processed per second
+D) Number of developers
+
+Answer: C
+Explanation: Throughput measures transactions processed per second.
+
+Q18. Which metrics indicate hardware and communication delays?
+A) Disk I/O & Network Latency
+B) CPU & Memory Usage
+C) Response Time and Throughput
+D) Error Percentage
+
+Answer: A
+Explanation: Disk I/O & Network Latency indicate hardware and communication delays.
+
+Q19. What does Error Percentage measure?
+A) User satisfaction
+B) Development speed
+C) Code complexity
+D) Overall system reliability
+
+Answer: D
+Explanation: Error Percentage measures overall system reliability.
+
+Q20. Which KPIs are tied to SLA performance thresholds?
+A) Response time, throughput, TPS, resource utilization, error rate, scalability index
+B) Documentation completeness
+C) Developer productivity
+D) Lines of code, number of classes
+
+Answer: A
+Explanation: Core KPIs include response time, throughput, TPS, resource utilization, error rate, and scalability index—all tied to SLA performance thresholds.
+
+================================================================================
+SECTION 5: LOAD TESTING ARCHITECTURE & COMPONENTS
+================================================================================
+
+Q21. What is the main goal of load testing?
+A) Ensure systems can handle anticipated number of simultaneous users
+B) Check color schemes
+C) Verify documentation
+D) Test code syntax
+
+Answer: A
+Explanation: The goal is to ensure systems can handle the anticipated number of simultaneous users.
+
+Q22. What component manages and orchestrates load tests?
+A) Load Injectors
+B) Load Controller (Orchestrator)
+C) Results Dashboard
+D) Metrics Collector
+
+Answer: B
+Explanation: The Load Controller (Orchestrator) manages load tests, defines scenarios & schedules, and controls execution.
+
+Q23. What do Load Injectors (Agents) do?
+A) Simulate user interactions and generate traffic
+B) Analyze results
+C) Deploy applications
+D) Write test scripts
+
+Answer: A
+Explanation: Load Injectors simulate user interactions for testing purposes and generate traffic to evaluate performance under stress.
+
+Q24. What does the Metrics Collector gather?
+A) User feedback
+B) Client/server performance data including response times, resource usage, error rates
+C) Design documents
+D) Source code
+
+Answer: B
+Explanation: Metrics Collector gathers client/server performance data including key metrics like response times, resource usage, and error rates.
+
+Q25. What provides a visual overview of KPIs from load tests?
+A) Source code editor
+B) Database
+C) Email client
+D) Results Dashboard
+
+Answer: D
+Explanation: Results Dashboard provides a visual overview of KPIs from load tests with real-time metrics.
+
+================================================================================
+SECTION 6: LOAD TESTING TOOLS
+================================================================================
+
+Q26. Which of the following is a popular load testing tool?
+A) Photoshop
+B) Microsoft Word
+C) Excel
+D) Apache JMeter
+
+Answer: D
+Explanation: Apache JMeter is a key tool in the load testing landscape.
+
+Q27. Which cloud-based service facilitates seamless integration with CI/CD pipelines?
+A) Google Drive
+B) Azure Load Testing
+C) iCloud
+D) Dropbox
+
+Answer: B
+Explanation: Azure Load Testing facilitates seamless integration with CI/CD pipelines.
+
+Q28. Which tools are mentioned for load testing? (Select applicable)
+A) Chrome, Firefox
+B) JMeter, LoadRunner, Locust
+C) Word, Excel, PowerPoint
+D) Photoshop, Illustrator
+
+Answer: B
+Explanation: Key tools include Apache JMeter, LoadRunner, Locust, Grafana k6, and WebLOAD.
+
+================================================================================
+SECTION 7: COMMON PERFORMANCE BOTTLENECKS
+================================================================================
+
+Q29. What can cause slow database operations under load?
+A) More RAM
+B) Better monitors
+C) Unoptimized queries or missing indexes
+D) Fast processors
+
+Answer: C
+Explanation: Unoptimized queries or missing indexes can cause slow database operations.
+
+Q30. What leads to delays and reduced system throughput during heavy traffic?
+A) Thread blocking and lock contention
+B) Better keyboards
+C) More storage
+D) Fast networks
+
+Answer: A
+Explanation: Thread blocking and lock contention lead to delays, deadlocks, and reduced system throughput.
+
+Q31. What can cause high response times at scale?
+A) Fast processors
+B) Better cables
+C) More memory
+D) Network latency and slow API calls
+
+Answer: D
+Explanation: High response times are caused by poor network conditions, overloaded backend services, or inefficient payload sizes.
+
+Q32. What can lead to crashes and degraded performance?
+A) Fast CPUs
+B) Better monitors
+C) Memory leaks and inefficient caching
+D) More disk space
+
+Answer: C
+Explanation: Poor memory management or missing caching strategies can cause increasing memory usage over time.
+
+================================================================================
+SECTION 8: BEST PRACTICES & STRATEGIES
+================================================================================
+
+Q33. What should test scenarios follow to reflect true system usage?
+A) Random patterns
+B) Theoretical models
+C) Developer preferences
+D) Realistic user journeys
+
+Answer: D
+Explanation: Design test scenarios that follow real customer workflows to reflect true system usage patterns.
+
+Q34. What should be added to mimic natural human behavior in tests?
+A) Infinite loops
+B) Random delays
+C) Pacing and Think Time
+D) Error messages
+
+Answer: C
+Explanation: Add realistic delays between user actions to mimic natural human behavior and distribute load accurately.
+
+Q35. When should performance tests be run?
+A) Only in production
+B) Start early in SDLC and automate repetitive tests
+C) Never
+D) Only at the end
+
+Answer: B
+Explanation: Start early in SDLC and automate repetitive tests.
+
+Q36. What type of data should be used in performance testing?
+A) Test data only
+B) No data
+C) Production-like data
+D) Random data
+
+Answer: C
+Explanation: Use production-like data and environments for accurate performance testing.
+
+================================================================================
+SECTION 9: QUALITY METRICS
+================================================================================
+
+Q37. How is Test Coverage calculated?
+A) Total items - Items tested
+B) (Items tested / Total items) × 100%
+C) Items tested + Total items
+D) (Total items / Items tested) × 100%
+
+Answer: B
+Explanation: Coverage = (Number of items tested / Total number of items) × 100%
+
+Q38. What does Defect Density measure?
+A) Number of developers
+B) Testing time
+C) Lines of code written
+D) Number of defects per unit size of software
+
+Answer: D
+Explanation: Defect Density = Total Defects / Size of Software (per 1,000 lines of code).
+
+Q39. How is Test Case Effectiveness calculated?
+A) (Total Defects / Defects Found by Test Cases) × 100%
+B) (Defects Found by Test Cases / Total Defects) × 100%
+C) Defects Found + Total Defects
+D) Total Defects - Defects Found
+
+Answer: B
+Explanation: Effectiveness = (Defects Found by Test Cases / Total Defects) × 100%
+
+Q40. What does Defect Leakage measure?
+A) Defects found during development
+B) Total defects
+C) Percentage of defects that escaped to production
+D) Fixed defects
+
+Answer: C
+Explanation: Leakage = (Defects Found in Production / Total Defects) × 100%
+
+Q41. What does MTTD stand for?
+A) Mean Time To Detect
+B) Minimum Time To Debug
+C) Mean Time To Deploy
+D) Maximum Time To Develop
+
+Answer: A
+Explanation: MTTD is Mean Time To Detect - average time taken to detect a defect.
+
+Q42. What does MTTR stand for?
+A) Mean Time To Repair
+B) Maximum Time To Run
+C) Minimum Time To Respond
+D) Mean Time To Release
+
+Answer: A
+Explanation: MTTR is Mean Time To Repair - average time taken to fix a defect.
+
+Q43. How is Automation Coverage calculated?
+A) Manual + Automated tests
+B) Automated - Manual tests
+C) (Total Test Cases / Automated Test Cases) × 100%
+D) (Automated Test Cases / Total Test Cases) × 100%
+
+Answer: D
+Explanation: Automation Coverage = (Automated Test Cases / Total Test Cases) × 100%
+
+================================================================================
+SECTION 10: CASE STUDY - AMAZON PRIME DAY 2020
+================================================================================
+
+Q44. How many items were sold during Amazon Prime Day 2020?
+A) 100 million
+B) 500 million
+C) 200 million
+D) Over 300 million
+
+Answer: D
+Explanation: Over 300 million items were sold globally during Prime Day 2020.
+
+Q45. What was the peak load during Prime Day 2020?
+A) 100 million requests per minute
+B) 290 million HTTP requests per minute
+C) 500 million requests per minute
+D) 200 million requests per minute
+
+Answer: B
+Explanation: Peak load reached 290 million HTTP requests per minute.
+
+Q46. How many messages per second were processed by SQS?
+A) 10 million
+B) 25 million
+C) 47.7 million
+D) 100 million
+
+Answer: C
+Explanation: 47.7 million messages per second were processed by SQS.
+
+Q47. What was the response time target during Prime Day?
+A) Under 5 seconds
+B) Under 10 seconds
+C) Under 2 seconds
+D) Under 1 second
+
+Answer: C
+Explanation: Response times were maintained below 2 seconds.
+
+Q48. What tools did Amazon use for load testing?
+A) Only unit tests
+B) No testing tools
+C) JMeter and Gatling
+D) Only manual testing
+
+Answer: C
+Explanation: Testing tools included JMeter and Gatling for simulating real user behavior.
+
+Q49. What was the downtime during Prime Day 2020?
+A) 30 minutes
+B) 2 hours
+C) 15 minutes
+D) Zero downtime
+
+Answer: D
+Explanation: There was zero downtime during the event.
+
+================================================================================
+SECTION 11: OPTIMIZATION & SCALABILITY STRATEGIES
+================================================================================
+
+Q50. What helps reduce database and API load by serving frequently accessed data?
+A) Caching Layers (Redis, CDN)
+B) More network cables
+C) Bigger databases
+D) More servers
+
+Answer: A
+Explanation: Caching Layers (Redis, CDN) reduce database and API load by serving frequently accessed data from fast in-memory caches.
+
+Q51. What distributes traffic evenly across multiple servers?
+A) More bandwidth
+B) Load Balancing
+C) Faster CPUs
+D) Single server
+
+Answer: B
+Explanation: Load Balancing distributes traffic evenly across multiple servers or services to prevent hotspots.
+
+Q52. What automatically adds or removes compute resources based on real-time demand?
+A) Auto-Scaling Groups
+B) Manual scaling
+C) Fixed resources
+D) Static allocation
+
+Answer: A
+Explanation: Auto-Scaling Groups automatically add or remove compute resources based on real-time demand to prevent overload.
+
+Q53. What type of processing uses message queues to offload heavy tasks?
+A) Synchronous processing
+B) Inline processing
+C) Asynchronous Processing (Queue Offloading)
+D) Manual processing
+
+Answer: C
+Explanation: Queue Offloading uses message queues (Kafka, RabbitMQ, SQS) to offload heavy or long-running tasks.
+
+Q54. What SQL optimization technique reduces execution time?
+A) Removing all indexes
+B) SQL Tuning (indexes, avoiding unnecessary joins)
+C) Using more joins
+D) Adding more tables
+
+Answer: B
+Explanation: SQL Tuning optimizes queries by using indexes, avoiding unnecessary joins, and minimizing large scans.
+
+Q55. What technique reuses database connections instead of creating new ones?
+A) Connection Pooling
+B) Connection deletion
+C) Connection duplication
+D) Connection creation
+
+Answer: A
+Explanation: Connection Pooling reuses database connections instead of creating new ones, reducing overhead and latency.
+
+================================================================================
+SECTION 12: CHALLENGES IN PERFORMANCE TESTING
+================================================================================
+
+Q56. What is a major challenge with cloud testing costs?
+A) Scaling to simulate thousands of users may increase compute and storage expenses
+B) Cloud has unlimited free resources
+C) Cloud testing costs nothing
+D) Cloud testing is always free
+
+Answer: A
+Explanation: Load and stress testing in cloud environments can incur significant costs when scaling to simulate thousands of users.
+
+Q57. What causes unreliable performance results in testing?
+A) Testing too frequently
+B) Using the same environment everywhere
+C) Having too many servers
+D) Inconsistent Environments (differences between dev, test, and production)
+
+Answer: D
+Explanation: Differences between dev, test, and production environments can lead to unreliable performance results.
+
+Q58. What makes identifying performance bottlenecks challenging in distributed systems?
+A) Complex Microservices Debugging (inter-service latency, asynchronous processing)
+B) No network communication
+C) Simple architecture
+D) Single server setup
+
+Answer: A
+Explanation: Distributed systems and microservices make identifying performance bottlenecks challenging due to inter-service latency and network overhead.
+
+================================================================================
+SECTION 13: CI/CD INTEGRATION & MONITORING
+================================================================================
+
+Q59. What should happen if response times exceed defined thresholds in CI/CD?
+A) Block deployments (Performance Gates)
+B) Ignore the issue
+C) Continue deployment anyway
+D) Deploy faster
+
+Answer: A
+Explanation: Performance Gates block deployments if response times, throughput, or error rates exceed defined thresholds.
+
+Q60. When should performance tests be run in the development cycle?
+A) Only at the end
+B) Only in production
+C) Never
+D) Early in development (Shift-Left Performance Testing)
+
+Answer: D
+Explanation: Shift-Left Performance Testing runs performance tests early in development to detect bottlenecks before production.
+
+Q61. What monitors latency, server health, and performance in real-time?
+A) Application Performance Monitoring (APM) Tools
+B) Phone calls
+C) Text messages
+D) Email
+
+Answer: A
+Explanation: APM Tools like Dynatrace and New Relic monitor latency, server health, and performance in real-time.
+
+Q62. What visualizes CPU, memory, throughput trends during load tests?
+A) Spreadsheets
+B) Email reports
+C) Grafana Dashboards
+D) Text files
+
+Answer: C
+Explanation: Grafana Dashboards visualize CPU, memory, throughput, and API latency trends during load tests and production monitoring.
+
+================================================================================
+SECTION 14: MOBILE PERFORMANCE TESTING
+================================================================================
+
+Q63. What are key challenges in mobile performance testing?
+A) No user expectations
+B) Simple testing requirements
+C) Limited device resources (CPU, memory, battery) and varying network conditions
+D) Unlimited resources
+
+Answer: C
+Explanation: Challenges include limited device resources (CPU, memory, battery) and varying network conditions (3G/4G/5G/Wi-Fi).
+
+Q64. What is a key focus area for mobile performance testing?
+A) Desktop performance only
+B) Battery and Power Optimization
+C) Server-side only
+D) Network cables
+
+Answer: B
+Explanation: Battery and Power Optimization is crucial - reduce CPU and network activity to avoid power drain.
+
+Q65. What outcome results from good mobile performance testing?
+A) Faster apps, longer battery life, better scalability
+B) Lower ratings
+C) Slower apps
+D) More bugs
+
+Answer: A
+Explanation: Good performance testing results in faster apps, longer battery life, better scalability, and higher user retention.
+
+================================================================================
+SECTION 15: COMPREHENSIVE UNDERSTANDING
+================================================================================
+
+Q66. What is the main takeaway about performance optimization?
+A) It's never necessary
+B) It's only done at deployment
+C) Performance optimization is continuous and evolves with application growth
+D) It's a one-time task
+
+Answer: C
+Explanation: Performance tuning is not a one-time task; it evolves with application growth and usage patterns.
+
+Q67. Who needs to be involved for performance to be effective?
+A) Only testers
+B) Only developers
+C) Only managers
+D) Collaboration between developers, QA engineers, DevOps, and system architects
+
+Answer: D
+Explanation: Performance is a team effort requiring collaboration between developers, QA engineers, DevOps, and system architects.
+
+Q68. What philosophical statement summarizes the presentation?
+A) Testing is optional
+B) Quality assurance defines excellence; performance engineering sustains it
+C) Performance doesn't matter
+D) Speed over quality
+
+Answer: B
+Explanation: "Quality assurance defines excellence; performance engineering sustains it." — Adapted from Kung (2013)
+
+Q69. What prevents system crashes according to the presentation?
+A) Ignoring performance
+B) Identifying performance bottlenecks, memory leaks, and resource limits early
+C) Skipping testing
+D) Adding more features
+
+Answer: B
+Explanation: Performance testing identifies bottlenecks, memory leaks, and resource limits early, reducing downtime risks.
+
+Q70. What helps right-size resources and avoid unnecessary spending?
+A) Optimizing infrastructure usage by revealing inefficient code
+B) Using maximum resources always
+C) Buying more servers
+D) Ignoring costs
+
+Answer: A
+Explanation: Performance testing optimizes infrastructure usage by revealing inefficient code and overprovisioned servers.
+
+================================================================================
+END OF GROUP 5 QUESTIONS
+Total Questions: 70
+================================================================================

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group 6 - Test Automation</title>
+    <link rel="stylesheet" href="flashcard-style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="index.html" class="back-btn">← Back to Chapters</a>
+            <h1>Group 6: Test Automation</h1>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+
+        <div class="flashcard" id="flashcard">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="loading">Loading questions...</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn" class="control-btn">← Previous</button>
+            <button id="nextBtn" class="control-btn">Next →</button>
+        </div>
+
+        <div class="keyboard-hints">
+            <span>← → Arrow keys to navigate</span>
+            <span>Space/Enter to flip</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        // Load and parse QA6.txt
+        fetch('QA6.txt')
+            .then(response => response.text())
+            .then(text => {
+                initializeFlashcards(text);
+            })
+            .catch(error => {
+                console.error('Error loading questions:', error);
+                document.getElementById('flashcard').innerHTML = 
+                    '<div class="error">Error loading questions. Please make sure QA6.txt is in the same directory.</div>';
+            });
+    </script>
+</body>
+</html>

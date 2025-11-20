@@ -1,0 +1,787 @@
+GROUP 6 - TEST AUTOMATION
+Multiple Choice Questions by Topic and Presenter
+
+================================================================================
+SECTION 1: FUNDAMENTALS OF TEST AUTOMATION
+================================================================================
+
+Q1. What is Test Automation?
+A) Manual testing by humans
+B) Writing documentation
+C) Deploying applications
+D) Using software tools to automatically check whether an application works correctly
+
+Answer: D
+Explanation: Test Automation means using software tools to automatically check whether an application works the way it should by running scripts.
+
+Q2. What is an example of a test automation tool for web applications?
+A) Photoshop
+B) Microsoft Word
+C) Excel
+D) Selenium
+
+Answer: D
+Explanation: Selenium is a popular tool for automating web application testing.
+
+Q3. In the Gmail login example, what does the test script verify?
+A) Font size
+B) Browser version
+C) If the inbox page appears after login
+D) Email color
+
+Answer: C
+Explanation: The test script verifies if the inbox page appears after entering credentials and clicking "Next".
+
+Q4. Which of the following is NOT an objective of test automation?
+A) Make code more complex
+B) Increase speed & efficiency
+C) Expand coverage
+D) Improve accuracy & consistency
+
+Answer: A
+Explanation: Test automation objectives include increasing speed, improving accuracy, expanding coverage, and enabling continuous testing - not making code more complex.
+
+Q5. How does test automation improve accuracy?
+A) By requiring more human intervention
+B) By eliminating manual variability and establishing stable baselines
+C) By introducing random errors
+D) By slowing down testing
+
+Answer: B
+Explanation: Test automation improves accuracy by eliminating manual variability and establishing stable baselines for UI/API validations.
+
+================================================================================
+SECTION 2: CORE COMPONENTS OF TEST AUTOMATION
+================================================================================
+
+Q6. What is Test Data?
+A) Random information
+B) Documentation files
+C) The input information that automated tests use while running
+D) Test results only
+
+Answer: C
+Explanation: Test Data is the input information that your automated tests use while running, telling the test what to type, click, or expect.
+
+Q7. What are Test Scripts?
+A) Automated instructions or code that perform the testing steps
+B) Movie scripts
+C) User manuals
+D) Configuration files
+
+Answer: A
+Explanation: Test scripts are the automated instructions or code that perform the testing steps, telling the computer what to do.
+
+Q8. What is the Test Environment?
+A) The development team
+B) Where your automated tests actually run, including hardware, software, and configurations
+C) The office building
+D) The project timeline
+
+Answer: B
+Explanation: The test environment is where automated tests run, including all hardware, software, and configurations needed for testing.
+
+Q9. What do Test Management & Reporting tools do?
+A) Track results, analyze trends, and show what failed and why
+B) Deploy applications
+C) Write code
+D) Design user interfaces
+
+Answer: A
+Explanation: Test management and reporting tools track results, analyze trends, and see what failed and why after tests run.
+
+================================================================================
+SECTION 3: KEY BENEFITS OF TEST AUTOMATION
+================================================================================
+
+Q10. Which is a key benefit of test automation?
+A) Faster feedback and reduced time-to-market
+B) More manual work required
+C) Higher error rates
+D) Slower execution
+
+Answer: A
+Explanation: Test automation provides faster feedback and reduces time-to-market by running tests quickly.
+
+Q11. How does automation improve test coverage?
+A) By testing across browsers, devices, and data sets
+B) By only testing happy paths
+C) By ignoring edge cases
+D) By testing less
+
+Answer: A
+Explanation: Automation expands coverage by testing across browsers, devices, data sets, and exploring edge cases.
+
+Q12. What does enabling continuous testing mean?
+A) Testing once a year
+B) No testing at all
+C) Manual testing only
+D) Integrating with CI/CD for quality gates at every stage
+
+Answer: D
+Explanation: Continuous testing means integrating with CI/CD pipelines to provide quality gates at every stage of development.
+
+================================================================================
+SECTION 4: TEST AUTOMATION ARCHITECTURE (5 LAYERS)
+================================================================================
+
+Q13. What does the Test Layer do?
+A) Validates results only
+B) Writes and runs the actual test cases
+C) Opens browsers
+D) Stores data
+
+Answer: B
+Explanation: The Test Layer is where we write and run the actual test cases, telling what needs to be tested.
+
+Q14. What does the Data Layer provide?
+A) Browser drivers
+B) Test scripts
+C) Test data like usernames, passwords, and product names
+D) Validation logic
+
+Answer: C
+Explanation: The Data Layer stores all the test data used in testing, providing input data from files like Excel, JSON, or databases.
+
+Q15. What is the purpose of the Business Layer?
+A) To validate results
+B) To store test results
+C) To open browsers
+D) To contain the steps and rules for each feature and connect test steps to program actions
+
+Answer: D
+Explanation: The Business Layer contains the steps and rules for each feature and connects the test steps to actual program actions.
+
+Q16. What does the Validation Layer check?
+A) Whether the result is correct by comparing expected vs actual
+B) Browser version
+C) Network speed
+D) Code syntax
+
+Answer: A
+Explanation: The Validation Layer checks whether the result is correct by comparing the expected result with what actually happened.
+
+Q17. What is the Core Layer?
+A) The user interface
+B) The top layer
+C) The data storage
+D) The base or foundation that helps set up browsers, drivers, reports, and tools
+
+Answer: D
+Explanation: The Core Layer is the foundation that helps set up the browser, drivers, reports, and other tools, supporting all other layers.
+
+================================================================================
+SECTION 5: TEST AUTOMATION FRAMEWORKS
+================================================================================
+
+Q18. What is a Test Automation Framework?
+A) A programming language
+B) A set of rules, structure, and guidelines that help create and organize test cases
+C) A bug tracking system
+D) A testing tool
+
+Answer: B
+Explanation: A framework is a set of rules, structure, and guidelines that help testers create and organize test cases.
+
+Q19. What is a characteristic of Linear Framework?
+A) Best for large projects
+B) Uses complex coding
+C) Tests are recorded and played back - easy but not good for big projects
+D) Highly scalable
+
+Answer: C
+Explanation: Linear Framework uses record and playback - it's easy but not suitable for big projects.
+
+Q20. What does Modular Framework do?
+A) Splits the app into smaller parts (modules) - easy to fix and reuse
+B) Uses keywords only
+C) Tests everything at once
+D) Records everything
+
+Answer: A
+Explanation: Modular Framework splits the app into smaller parts (modules), making it easy to fix and reuse.
+
+Q21. What is a Data-Driven Framework?
+A) Framework with no data
+B) Test data is stored separately - same test runs with many data sets
+C) No separation of data
+D) Only one data set
+
+Answer: B
+Explanation: Data-Driven Framework stores test data separately, allowing the same test to run with many data sets.
+
+Q22. What characterizes a Keyword-Driven Framework?
+A) No keywords
+B) Only for experts
+C) Complex coding required
+D) Uses simple keywords like Click or Login - less coding needed
+
+Answer: D
+Explanation: Keyword-Driven Framework uses simple keywords like Click or Login, requiring less coding.
+
+Q23. What is a Hybrid Framework?
+A) Only one framework type
+B) Outdated approach
+C) Mixes two or more frameworks - flexible and widely used
+D) No flexibility
+
+Answer: C
+Explanation: Hybrid Framework mixes two or more frameworks, providing flexibility and is widely used.
+
+Q24. What is the BDD Framework?
+A) Tests written in plain English - easy for everyone to understand
+B) Tests written in binary
+C) No human-readable format
+D) Tests written in code only
+
+Answer: A
+Explanation: BDD (Behavior-Driven Development) Framework allows tests to be written in plain English, making them easy for everyone to understand.
+
+================================================================================
+SECTION 6: CI/CD & CONTINUOUS INTEGRATION
+================================================================================
+
+Q25. What is Continuous Integration (CI)?
+A) Testing once at the end
+B) Manual integration only
+C) Practice where developers frequently merge code, triggering automated build and test cycles
+D) No integration
+
+Answer: C
+Explanation: CI is the practice where developers frequently merge code into a shared repository, with each merge triggering automated build and test cycles.
+
+Q26. What is Continuous Delivery/Deployment (CD)?
+A) No deployment
+B) Testing without delivery
+C) Automatically delivering or deploying tested builds to staging or production
+D) Manual deployment only
+
+Answer: C
+Explanation: CD extends CI by automatically delivering or deploying tested builds to staging or production environments.
+
+Q27. Why is test automation essential in CI/CD?
+A) It provides quality gates for every commit and instant defect detection
+B) It increases manual work
+C) It's not essential
+D) It slows down development
+
+Answer: A
+Explanation: Test automation is essential in CI/CD to provide quality gates for every commit, enable instant defect detection, and provide continuous feedback.
+
+Q28. What happens when automated tests fail in a CI/CD pipeline?
+A) Tests are ignored
+B) The pipeline continues anyway
+C) Deployment is stopped and alerts are sent
+D) Nothing
+
+Answer: C
+Explanation: Continuous tests run in real time and stop deployment on failure, preventing broken builds and costly production rollbacks.
+
+Q29. How are CI/CD results shared with developers?
+A) By mail once a week
+B) Never shared
+C) Instantly via tools like Jenkins or Slack
+D) Only in meetings
+
+Answer: C
+Explanation: Results are shared instantly via tools like Jenkins or Slack, providing fast feedback loops.
+
+================================================================================
+SECTION 7: TEST AUTOMATION IN AGILE & DEVOPS
+================================================================================
+
+Q30. How does Agile development approach testing?
+A) Annual testing cycles
+B) Testing only at the end
+C) Development and testing happen continuously in short sprints
+D) No testing required
+
+Answer: C
+Explanation: Agile is iterative and incremental, with development and testing happening continuously in short sprints.
+
+Q31. What is Shift-Left Testing in Agile?
+A) Moving testing to the end
+B) Only production testing
+C) QA begins testing as soon as requirements or code are available
+D) No testing
+
+Answer: C
+Explanation: Shift-Left Testing means QA begins testing as soon as requirements or code are available.
+
+Q32. What is the purpose of automated regression in sprints?
+A) To create more bugs
+B) To eliminate testing
+C) To slow down development
+D) To check every build against existing features to prevent breakage
+
+Answer: D
+Explanation: Automated regression in sprints checks every build against existing features to prevent breakage.
+
+Q33. What is TDD (Test Driven Development)?
+A) Manual testing only
+B) Testing after coding
+C) Automated tests define success before code exists
+D) No testing
+
+Answer: C
+Explanation: In TDD, automated tests define success before code exists (Test First Approach).
+
+Q34. What principle emphasizes collaboration in Agile automation?
+A) Collaboration Over Silos - QA, Dev, and Product teams work together
+B) Individual work only
+C) Siloed teams
+D) No communication
+
+Answer: A
+Explanation: Collaboration Over Silos means QA, Dev, and Product teams work together to maintain automation suites.
+
+================================================================================
+SECTION 8: BENEFITS OF AUTOMATION IN AGILE & DEVOPS
+================================================================================
+
+Q35. How does automation affect sprint execution?
+A) Stops development
+B) No effect
+C) Accelerates validation of new features and bug fixes
+D) Slows it down
+
+Answer: C
+Explanation: Automated testing accelerates validation of new features and bug fixes within each sprint.
+
+Q36. What does automation enable in terms of test coverage?
+A) Manual tests only
+B) Running hundreds of regression and integration tests across multiple builds
+C) Less coverage
+D) No tests
+
+Answer: B
+Explanation: Automation enables running hundreds of regression and integration tests across multiple builds.
+
+Q37. How does automation reduce errors?
+A) By randomizing tests
+B) By adding more manual steps
+C) By skipping tests
+D) By replacing manual, repetitive testing with automated scripts that execute flawlessly
+
+Answer: D
+Explanation: Automation replaces manual, repetitive testing with automated scripts that execute flawlessly every time.
+
+Q38. What role does automation play in DevOps?
+A) No role
+B) Only monitoring
+C) Only deployment
+D) Bridges Development, Testing & Operations, ensuring quality across build → deploy → monitor
+
+Answer: D
+Explanation: Automation bridges Development, Testing & Operations, ensuring quality across the build → deploy → monitor pipeline.
+
+Q39. What is Infrastructure as Code (IaC) in DevOps?
+A) Manual setup only
+B) Automates test environments using Docker and Kubernetes
+C) No automation
+D) Paper documentation
+
+Answer: B
+Explanation: Infrastructure as Code automates test environments using Docker and Kubernetes.
+
+================================================================================
+SECTION 9: AI AND ML IN TEST AUTOMATION
+================================================================================
+
+Q40. Why is AI/ML needed in testing?
+A) To eliminate all testing
+B) To handle increasing software complexity and shorter release cycles
+C) To make testing slower
+D) To reduce quality
+
+Answer: B
+Explanation: AI/ML in testing addresses increasing software complexity, shorter release cycles, and the demand for instant feedback.
+
+Q41. What is a major problem with traditional test scripts?
+A) Test scripts are brittle and rely on fixed locators, breaking with UI changes
+B) They're too flexible
+C) They require no maintenance
+D) They never fail
+
+Answer: A
+Explanation: Test scripts are brittle and fragile, relying on fixed locators like XPaths or IDs that break when UI changes.
+
+Q42. How does AI help with test case generation?
+A) By requiring more manual work
+B) By eliminating all tests
+C) By making tests harder
+D) By automatically creating, optimizing, and updating test cases based on requirements
+
+Answer: D
+Explanation: AI automatically creates, optimizes, and updates test cases based on system requirements.
+
+Q43. What can NLP (Natural Language Processing) models do in testing?
+A) Nothing useful
+B) Interpret system requirements and user stories to generate test scenarios
+C) Only translate languages
+D) Write documentation only
+
+Answer: B
+Explanation: NLP models enable AI to interpret system requirements and user stories to automatically generate test scenarios.
+
+Q44. What do Large Language Models (LLMs) do in test automation?
+A) Replace all testers
+B) Only chat
+C) Nothing
+D) Convert test scenarios into ready-to-run test scripts
+
+Answer: D
+Explanation: LLMs like GPT-4 convert test scenarios into ready-to-run test scripts.
+
+Q45. How does ML help with test prioritization?
+A) Random selection
+B) By skipping tests
+C) By analyzing past defects and execution logs to identify high-risk modules
+D) By testing everything equally
+
+Answer: C
+Explanation: ML studies past defects, execution logs, and code changes to identify high-risk modules and prioritize tests.
+
+Q46. What is Self-Healing in test automation?
+A) No healing capability
+B) Tests that never fail
+C) AI automatically detects and repairs broken test scripts when UI changes
+D) Manual fixes only
+
+Answer: C
+Explanation: Self-healing uses AI to automatically detect, repair, and update broken test scripts when the application changes.
+
+================================================================================
+SECTION 10: ETHICAL CONSIDERATIONS IN AI/ML TESTING
+================================================================================
+
+Q47. What is a data privacy concern with AI-driven testing?
+A) No concerns exist
+B) AI systems require access to production or user data, raising privacy and compliance concerns
+C) Privacy is not important
+D) AI doesn't use data
+
+Answer: B
+Explanation: AI-driven test automation systems require access to production or user data, raising privacy and compliance concerns.
+
+Q48. What is the risk of bias in ML models for testing?
+A) Bias improves testing
+B) If training data is biased or incomplete, AI may generate unfair or unreliable test cases
+C) ML has no bias
+D) No risk exists
+
+Answer: B
+Explanation: If training data is biased or incomplete, AI may generate unfair or unreliable test cases.
+
+Q49. What is a challenge with accountability in AI testing?
+A) Humans are never needed
+B) No errors occur
+C) When AI makes errors, determining accountability can be complex
+D) Always clear
+
+Answer: C
+Explanation: When AI-driven testing systems make errors like missing defects or flagging false positives, determining accountability can be complex.
+
+Q50. What is the risk of over-reliance on automation?
+A) More human involvement
+B) No risk
+C) Better testing always
+D) Blindly trusting AI may reduce human critical thinking and exploratory testing
+
+Answer: D
+Explanation: Blindly trusting AI may reduce human critical thinking and exploratory testing.
+
+Q51. What concern exists with intellectual property in AI-generated tests?
+A) No legal issues
+B) Perfect ownership always
+C) Test cases generated by LLMs may use patterns or data from external sources
+D) No concerns
+
+Answer: C
+Explanation: Test cases generated by LLMs may use patterns or data from external sources, raising intellectual property concerns.
+
+================================================================================
+SECTION 11: SELF-HEALING TEST AUTOMATION & HEALENIUM
+================================================================================
+
+Q52. What problem does self-healing automation solve?
+A) Slow test execution
+B) Traditional frameworks failing due to minor UI changes like locator changes
+C) Too many tests
+D) Fast applications
+
+Answer: B
+Explanation: Self-healing solves the problem of traditional test automation frameworks being prone to failures due to minor UI changes.
+
+Q53. What is Healenium?
+A) An open-source, self-healing library for Selenium test automation
+B) A bug tracking tool
+C) A database
+D) A programming language
+
+Answer: A
+Explanation: Healenium is an open-source, self-healing library for Selenium test automation.
+
+Q54. How does Healenium work?
+A) Manual fixes only
+B) Requires constant human intervention
+C) Uses ML algorithms to analyze web pages for changes and automatically find new locators
+D) Only works offline
+
+Answer: C
+Explanation: Healenium uses ML algorithms to analyze web pages for changes, automatically finds new locators for updated elements, and fixes tests during runtime.
+
+Q55. What is a key benefit of Healenium?
+A) More manual work
+B) Slower testing
+C) Allows testers to focus on product-related issues rather than maintenance
+D) More failures
+
+Answer: C
+Explanation: Healenium allows testers to focus on product-related issues rather than constantly maintaining broken locators.
+
+Q56. What does Healenium's Dynamic Object Repository do?
+A) Stores nothing
+B) Deletes old locators
+C) Only stores one locator
+D) Maintains a learning repository of UI elements, storing multiple locator types
+
+Answer: D
+Explanation: Dynamic Object Repository maintains a learning repository of UI elements, storing multiple locator types and historical versions.
+
+Q57. What is Healenium's approach to integration?
+A) Requires complete rewrite
+B) No integration possible
+C) Complex setup required
+D) Plug-and-Play Design with minimal setup
+
+Answer: D
+Explanation: Healenium has a Plug-and-Play Design with minimal setup, acting as a wrapper or plugin to existing test frameworks.
+
+================================================================================
+SECTION 12: ADVANTAGES & LIMITATIONS OF AI TESTING
+================================================================================
+
+Q58. What is an advantage of AI in testing?
+A) More manual work
+B) Early defect prediction and reduced test maintenance
+C) Less accuracy
+D) Slower execution
+
+Answer: B
+Explanation: Advantages include early defect prediction, reduced test maintenance, predictive analytics, and enhanced accuracy.
+
+Q59. What is a limitation of AI in testing?
+A) No learning needed
+B) Too cheap
+C) Too simple
+D) High initial costs and resource intensity
+
+Answer: D
+Explanation: Limitations include high initial costs, resource intensity, need for skilled personnel, and data dependency.
+
+Q60. What challenge exists with AI understanding?
+A) No challenges
+B) Perfect understanding always
+C) Understands everything
+D) Limited understanding of business logic and context
+
+Answer: D
+Explanation: AI has limited understanding of business logic and context, requiring human oversight.
+
+Q61. What is required for maintaining AI/ML testing systems?
+A) No maintenance needed
+B) Continuous learning needs and skilled personnel
+C) No skills required
+D) One-time setup
+
+Answer: B
+Explanation: AI systems require maintenance, continuous learning needs, and skilled personnel to manage them effectively.
+
+================================================================================
+SECTION 13: POPULAR TEST AUTOMATION TOOLS
+================================================================================
+
+Q62. What type of tool is Selenium?
+A) Design tool
+B) Database tool
+C) Open-source automation tool for web UI testing
+D) Email client
+
+Answer: C
+Explanation: Selenium is one of the longest-standing open-source automation tools for web UI testing.
+
+Q63. What is a strength of Selenium?
+A) Limited language support
+B) Supports many programming languages and browsers with a large community
+C) Only works with one browser
+D) No community support
+
+Answer: B
+Explanation: Selenium supports many programming languages (Java, Python, C#, Ruby, etc.) and browsers with a large ecosystem.
+
+Q64. What is Cypress.io focused on?
+A) Mobile testing only
+B) Database testing
+C) End-to-end testing of web apps, especially JavaScript-heavy front-ends
+D) Backend testing only
+
+Answer: C
+Explanation: Cypress is a modern tool focused on end-to-end testing of web apps, especially JavaScript-heavy front-ends.
+
+Q65. What is a key feature of Cypress?
+A) Slow execution
+B) Fast feedback loop with real-time feedback and time travel debugging
+C) No debugging
+D) No browser support
+
+Answer: B
+Explanation: Cypress offers a fast feedback loop with real-time feedback, good debugging experience, and time travel debugging.
+
+Q66. Which tool is developed by Microsoft for browser automation?
+A) Cypress
+B) Playwright
+C) Selenium
+D) JMeter
+
+Answer: B
+Explanation: Playwright is developed by Microsoft and supports multiple browsers (Chromium, Firefox, WebKit) via a single API.
+
+Q67. What is Katalon Studio?
+A) A code editor
+B) An all-in-one automation solution for web, API, mobile, and desktop testing
+C) A database
+D) A design tool
+
+Answer: B
+Explanation: Katalon Studio is an all-in-one automation solution built on Selenium and Appium, supporting web, API, mobile, and desktop testing.
+
+Q68. What is Appium used for?
+A) Automating native, hybrid, and mobile web apps on iOS and Android
+B) Web testing only
+C) API testing only
+D) Desktop testing only
+
+Answer: A
+Explanation: Appium is an open-source tool for automating native, hybrid, and mobile web apps on iOS and Android.
+
+Q69. What type of tool is Robot Framework?
+A) Open-source generic automation framework with keyword-driven style
+B) Commercial tool only
+C) Database
+D) Web browser
+
+Answer: A
+Explanation: Robot Framework is an open-source generic automation framework with a keyword-driven style, good for both technical and non-technical testers.
+
+Q70. What is UFT One (formerly QTP)?
+A) A commercial automation tool for enterprise-grade functional testing
+B) A mobile app
+C) A free open-source tool
+D) A programming language
+
+Answer: A
+Explanation: UFT One is a commercial automation tool designed for enterprise-grade functional testing across desktop, web, mobile, and mainframe.
+
+================================================================================
+SECTION 14: FUTURE TRENDS IN TEST AUTOMATION
+================================================================================
+
+Q71. What is driving the need for testing reinvention?
+A) Less complexity
+B) Fewer requirements
+C) Slower development
+D) Rapid DevOps cycles, rise of microservices, and constant UI changes
+
+Answer: D
+Explanation: Rapid DevOps cycles compress releases into hours, rise of microservices creates complex systems, and constant UI changes increase maintenance burdens.
+
+Q72. What is a future trend with AI in testing?
+A) Eliminating all tests
+B) Less automation
+C) More manual work
+D) Self-healing automation and autonomous testing agents
+
+Answer: D
+Explanation: Future trends include self-healing automation that uses AI to detect UI changes and autonomous testing agents.
+
+Q73. What does Shift-Right testing focus on?
+A) No production testing
+B) Pre-development testing
+C) Production quality validation using observability tools and real-user monitoring
+D) Early development only
+
+Answer: C
+Explanation: Shift-Right uses observability tools like APM, real-user monitoring, and A/B testing to continuously validate quality under real-world conditions.
+
+Q74. What are Low-Code/No-Code platforms?
+A) Visual recorders and drag-and-drop tools enabling non-programmers to create tests
+B) Command-line only
+C) Expert-only tools
+D) Complex coding required
+
+Answer: A
+Explanation: No-Code platforms use visual recorders and drag-and-drop tools, enabling business analysts and manual testers to create tests without coding.
+
+Q75. What specialized testing is expanding automation's role?
+A) Only functional testing
+B) Automated security testing, performance engineering, and accessibility automation
+C) No specialization
+D) Manual testing only
+
+Answer: B
+Explanation: Specialized non-functional tests include automated security testing (DAST/SAST), performance engineering, and accessibility automation (WCAG 2.1).
+
+================================================================================
+SECTION 15: MODERN SDET ROLE & COMPREHENSIVE QUESTIONS
+================================================================================
+
+Q76. What new skills are required for the SDET of the future?
+A) Only manual testing
+B) Only coding
+C) No new skills
+D) Data science, analytics, cloud technologies, DevOps, and observability tools
+
+Answer: D
+Explanation: Future SDETs need to apply data science, leverage cloud and DevOps, utilize observability tools, and design adaptive automation strategies.
+
+Q77. What are the three core shifts shaping the future of test automation?
+A) Fast, cheap, good
+B) Speed, cost, quality
+C) Intelligence, Inclusivity, and Integration
+D) Manual, automated, hybrid
+
+Answer: C
+Explanation: The three core shifts are Intelligence (AI-powered automation), Inclusivity (no-code/low-code tools), and Integration (continuous testing).
+
+Q78. What is the role of modern test automation frameworks?
+A) Make testing slower
+B) Only manual testing
+C) Frameworks like Playwright and Cypress lead for speed, reliability, and developer focus
+D) Eliminate all testing
+
+Answer: C
+Explanation: Modern frameworks like Playwright and Cypress lead for web apps due to speed, reliability, and developer focus.
+
+Q79. Why are API testing tools dominant today?
+A) Only UI testing matters
+B) APIs are rarely used
+C) APIs are outdated
+D) APIs handle most application logic today
+
+Answer: D
+Explanation: API testing tools like Postman and Rest Assured dominate because APIs handle most application logic today.
+
+Q80. What do integrated platforms consolidate?
+A) Nothing
+B) Only documentation
+C) Planning, low-code test creation, cloud-based parallel execution, and reporting
+D) Manual processes
+
+Answer: C
+Explanation: Integrated platforms consolidate planning, low-code/no-code test creation, cloud-based parallel execution, and reporting to simplify workflows.
+
+================================================================================
+END OF GROUP 6 QUESTIONS
+Total Questions: 80
+================================================================================

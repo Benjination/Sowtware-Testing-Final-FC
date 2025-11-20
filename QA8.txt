@@ -1,0 +1,1369 @@
+GROUP 8 - AI/ML SYSTEM TESTING
+Multiple Choice Questions by Topic and Presenter
+
+================================================================================
+SECTION 1: INTRODUCTION TO AI/ML SYSTEM TESTING
+================================================================================
+
+Q1. What is ML system testing?
+A) Ensuring AI models behave as intended across data, model, and code components
+B) Only testing UI
+C) Only testing code
+D) Testing hardware only
+
+Answer: A
+Explanation: ML system testing ensures AI models behave as intended, across data, model, and code components.
+
+Q2. What is the purpose of ML system testing?
+A) To reduce costs only
+B) To make models faster
+C) To eliminate all testing
+D) To detect inconsistencies between expected and actual model behavior
+
+Answer: D
+Explanation: The purpose is to detect inconsistencies between expected and actual model behavior.
+
+Q3. What does the scope of ML testing cover?
+A) Correctness, robustness, fairness, interpretability, and reliability
+B) Only cost
+C) Only speed
+D) Only accuracy
+
+Answer: A
+Explanation: The scope covers correctness, robustness, fairness, interpretability, and reliability.
+
+Q4. What is the goal of ML system testing?
+A) Improve trustworthiness of AI systems used in critical domains
+B) Reduce model size
+C) Eliminate testing
+D) Faster training
+
+Answer: A
+Explanation: The goal is to improve trustworthiness of AI systems used in critical domains.
+
+Q5. Why is the "oracle problem" a challenge in ML testing?
+A) Output is always known
+B) ML models never change
+C) ML testing stops after deployment
+D) Correct output is not always known for new data
+
+Answer: D
+Explanation: The oracle problem is challenging because ML is built to predict unseen data, so the "correct" output is unknown.
+
+Q6. Which of the following is an important reason for testing ML systems?
+A) To add animations to the app
+B) To make ML models look attractive
+C) To ensure fairness, safety, and reliability
+D) To shorten the dataset
+
+Answer: C
+Explanation: Testing ML systems is important to ensure fairness, safety, and reliability.
+
+================================================================================
+SECTION 2: WHY TESTING ML SYSTEMS IS DIFFERENT
+================================================================================
+
+Q7. How are traditional programs different from ML systems?
+A) No difference
+B) Both are the same
+C) Traditional are deterministic, ML are probabilistic and data-driven
+D) Traditional are probabilistic, ML are deterministic
+
+Answer: C
+Explanation: Traditional programs are deterministic; ML systems are data-driven and probabilistic, potentially giving different results each run.
+
+Q8. What is the Oracle Problem in ML?
+A) Oracle databases are incompatible
+B) The "correct" output is unknown for unseen data
+C) Knowing all outputs
+D) Models never predict correctly
+
+Answer: B
+Explanation: The Oracle Problem is that the "correct" output is unknown—ML is built to predict unseen data.
+
+Q9. What is Emergent Behavior in ML systems?
+A) Simple, isolated faults
+B) No interactions occur
+C) System-level interactions cause faults that can't be isolated easily
+D) Always predictable
+
+Answer: C
+Explanation: Emergent Behavior means system-level interactions cause faults that can't be isolated easily.
+
+Q10. What is the Explainability Gap?
+A) No validation needed
+B) Hard to interpret model reasoning, complicating validation
+C) Easy to interpret all models
+D) Models explain themselves
+
+Answer: B
+Explanation: The Explainability Gap means it's hard to interpret model reasoning, complicating validation.
+
+Q11. What are major industrial challenges in ML testing?
+A) Perfect data always available
+B) Test data collection, reproducibility, and performance regression
+C) No challenges exist
+D) Too much time available
+
+Answer: B
+Explanation: Industrial challenges include test data collection, reproducibility, and performance regression.
+
+================================================================================
+SECTION 3: REAL-WORLD IMPACT OF AI TESTING FAILURES
+================================================================================
+
+Q12. What is an example of bias in ML testing failures?
+A) Discriminatory loan or hiring algorithms (fairness errors)
+B) Accurate predictions
+C) Good user experience
+D) Fast performance
+
+Answer: A
+Explanation: Bias leads to discriminatory loan or hiring algorithms, representing fairness errors.
+
+Q13. What safety issue can occur with ML systems?
+A) Faster processing
+B) Autonomous-vehicle crashes due to unseen corner cases
+C) Better performance
+D) Lower costs
+
+Answer: B
+Explanation: Safety issues include autonomous-vehicle crashes due to unseen corner cases.
+
+Q14. What reliability issue can ML cause in medical imaging?
+A) Misdiagnosis in ML-based medical imaging
+B) Faster scans
+C) Perfect diagnosis
+D) Lower costs
+
+Answer: A
+Explanation: Reliability issues include misdiagnosis in ML-based medical imaging.
+
+Q15. How can ML systems lose trust?
+A) Accurate recommendations
+B) Chatbots or recommender systems amplifying misinformation
+C) Fast responses
+D) Perfect performance
+
+Answer: B
+Explanation: Trust loss occurs when chatbots or recommender systems amplify misinformation.
+
+Q16. Which of the following is an example of ML testing failure?
+A) Biased loan approval system
+B) Longer battery life
+C) Faster loading screen
+D) More colorful UI
+
+Answer: A
+Explanation: A biased loan approval system is an example of ML testing failure.
+
+================================================================================
+SECTION 4: TRADITIONAL VS. ML TESTING
+================================================================================
+
+Q17. What is the nature of traditional software testing?
+A) Unpredictable
+B) Deterministic, rule-based
+C) Probabilistic, data-driven
+D) Random
+
+Answer: B
+Explanation: Traditional software testing is deterministic and rule-based.
+
+Q18. What is the primary artifact in traditional testing?
+A) Model only
+B) Data + Model + Code
+C) Code only
+D) Data only
+
+Answer: C
+Explanation: The primary artifact in traditional testing is code.
+
+Q19. What is the primary artifact in ML system testing?
+A) Data + Model + Code
+B) Hardware
+C) Model only
+D) Code only
+
+Answer: A
+Explanation: The primary artifact in ML system testing is Data + Model + Code.
+
+Q20. What is the Test Oracle in traditional testing?
+A) Inferred
+B) Unknown
+C) Known expected output
+D) Probabilistic
+
+Answer: C
+Explanation: In traditional testing, the Test Oracle is the known expected output.
+
+Q21. What is the Test Oracle in ML testing?
+A) Unknown; inferred via metrics or metamorphic relations
+B) Always perfect
+C) Known output
+D) No oracle needed
+
+Answer: A
+Explanation: In ML testing, the oracle is unknown and inferred via metrics or metamorphic relations.
+
+Q22. What are failure modes in traditional testing?
+A) Data bias, overfitting
+B) Logic errors
+C) Model drift
+D) Data leakage
+
+Answer: B
+Explanation: Failure modes in traditional testing are logic errors.
+
+Q23. What are failure modes in ML testing?
+A) Syntax errors
+B) Compilation errors
+C) Logic errors only
+D) Data bias, overfitting, drift
+
+Answer: D
+Explanation: Failure modes in ML testing include data bias, overfitting, and drift.
+
+Q24. How does the codebase evolve in traditional testing?
+A) Constantly changing
+B) Static codebase
+C) Continuous learning
+D) Never stable
+
+Answer: B
+Explanation: Traditional testing has a static codebase.
+
+Q25. How does the system evolve in ML testing?
+A) Fixed forever
+B) Static
+C) Never changes
+D) Continuous learning
+
+Answer: D
+Explanation: ML systems evolve through continuous learning.
+
+Q26. What is explainability like in traditional software?
+A) Transparent logic
+B) Black box
+C) Opaque
+D) Unknown
+
+Answer: A
+Explanation: Traditional software has transparent logic.
+
+Q27. What is explainability like in ML systems?
+A) Often opaque ("black box")
+B) Always transparent
+C) Perfect clarity
+D) Easy to understand
+
+Answer: A
+Explanation: ML systems are often opaque and considered "black box."
+
+Q28. Traditional software is ______, but ML models are ______.
+A) Deterministic, probabilistic
+B) Random, fixed
+C) Probabilistic, deterministic
+D) Slow, fast
+
+Answer: A
+Explanation: Traditional software is deterministic, but ML models are probabilistic.
+
+Q29. ML systems depend heavily on ______.
+A) Hardware
+B) Data quality and distribution
+C) Only code
+D) Browser type
+
+Answer: B
+Explanation: ML systems depend heavily on data quality and distribution.
+
+================================================================================
+SECTION 5: DATA DEPENDENCY & CONTINUOUS LEARNING
+================================================================================
+
+Q30. What does traditional testing focus on?
+A) Feature engineering
+B) Code logic; defects arise from incorrect statements or algorithms
+C) Model training
+D) Data quality
+
+Answer: B
+Explanation: Traditional testing focuses on code logic, where defects arise from incorrect statements or algorithms.
+
+Q31. What does ML testing focus on?
+A) Hardware only
+B) UI design
+C) Data quality; bias, imbalance, labeling noise, and representativeness
+D) Code logic only
+
+Answer: C
+Explanation: ML testing focuses on data quality, including bias, imbalance, labeling noise, and representativeness.
+
+Q32. Where do bugs originate in ML systems?
+A) Only hardware
+B) Data collection/labeling errors, feature drift, data leakage, hyperparameter misconfigurations
+C) Only in code
+D) Only UI
+
+Answer: B
+Explanation: Bugs originate in data collection or labeling errors, feature drift and data leakage, and framework bugs or hyperparameter misconfigurations.
+
+Q33. What causes concept drift?
+A) Change in relationship between inputs and outputs
+B) Better data
+C) No change
+D) Stable relationships
+
+Answer: A
+Explanation: Concept drift is a change in the relationship between inputs and outputs.
+
+Q34. What causes data drift?
+A) Change in input distribution
+B) Better models
+C) No change
+D) Stable distributions
+
+Answer: A
+Explanation: Data drift is a change in input distribution.
+
+Q35. Why may tests that once passed fail later in ML systems?
+A) Tests are wrong
+B) Hardware changes
+C) Never happens
+D) Models adapt and evolve with new data (concept drift)
+
+Answer: D
+Explanation: Tests that once passed may fail later as models adapt to new data (concept drift).
+
+Q36. Concept drift occurs when:
+A) The app UI changes
+B) Dataset becomes smaller
+C) Model size increases
+D) Input-output relationship changes over time
+
+Answer: D
+Explanation: Concept drift occurs when the input-output relationship changes over time.
+
+Q37. Why do ML models need continuous monitoring?
+A) They run out of memory
+B) They improve automatically
+C) They never change
+D) New data can change model performance
+
+Answer: D
+Explanation: ML models need continuous monitoring because new data can change model performance.
+
+================================================================================
+SECTION 6: EXPLAINABILITY & REPRODUCIBILITY
+================================================================================
+
+Q38. Why is explainability challenging in ML?
+A) ML models (especially deep nets) act as black boxes—difficult to justify predictions
+B) Easy interpretation
+C) Perfect transparency
+D) Models are always clear
+
+Answer: A
+Explanation: ML models (especially deep nets) act as black boxes, making it difficult to justify predictions.
+
+Q39. Why is reproducibility challenging in ML?
+A) No dependencies
+B) Results depend on random seeds, data splits, and environment versions
+C) Perfect reproducibility
+D) Always reproducible
+
+Answer: B
+Explanation: Reproducibility is challenging because results depend on random seeds, data splits, and environment versions.
+
+Q40. What is the impact of explainability and reproducibility challenges?
+A) No impact
+B) Hinders debugging, regulatory compliance, and trust
+C) Improves performance
+D) Makes things easier
+
+Answer: B
+Explanation: These challenges hinder debugging, regulatory compliance, and trust.
+
+Q41. What is the CheckList framework used for?
+A) UI testing
+B) Hardware testing
+C) Behavioral testing
+D) Performance testing
+
+Answer: C
+Explanation: The CheckList framework is used for behavioral testing.
+
+Q42. What do LIME and SHAP provide?
+A) More data
+B) Smaller models
+C) Model interpretability
+D) Faster models
+
+Answer: C
+Explanation: LIME and SHAP are model interpretability tools.
+
+Q43. What are MLflow and DVC used for?
+A) Coding
+B) Hardware testing
+C) UI design
+D) Version control for datasets and experiments
+
+Answer: D
+Explanation: MLflow and DVC provide version control for datasets and experiments.
+
+================================================================================
+SECTION 7: AI SYSTEM TESTING TOOLS & FRAMEWORKS
+================================================================================
+
+Q44. What does TensorFlow Data Validation (TFDV) detect?
+A) Code errors
+B) UI bugs
+C) Schema issues, missing values, skew
+D) Network issues
+
+Answer: C
+Explanation: TFDV detects schema issues, missing values, and skew.
+
+Q45. What does Great Expectations do?
+A) Deploys models
+B) Trains models
+C) Checks if data meets defined expectations (format, range, uniqueness)
+D) Designs UI
+
+Answer: C
+Explanation: Great Expectations checks if data meets defined expectations regarding format, range, and uniqueness.
+
+Q46. What is MLflow used for?
+A) Data cleaning only
+B) UI design
+C) Model tracking, versioning, experiment comparisons
+D) Hardware testing
+
+Answer: C
+Explanation: MLflow is used for model tracking, versioning, and experiment comparisons.
+
+Q47. What does Evidently AI monitor?
+A) Drift, bias, performance metrics
+B) Network speed
+C) UI design
+D) Code quality only
+
+Answer: A
+Explanation: Evidently AI monitors drift, bias, and performance metrics.
+
+Q48. What does Deepchecks automatically detect?
+A) Network issues
+B) UI errors
+C) Overfitting, leakage, anomalies
+D) Hardware failures
+
+Answer: C
+Explanation: Deepchecks automatically detects overfitting, leakage, and anomalies.
+
+Q49. What does SHAP show?
+A) Network topology
+B) Hardware specs
+C) Which features influenced predictions
+D) Code errors
+
+Answer: C
+Explanation: SHAP shows which features influenced predictions.
+
+Q50. What does LIME explain?
+A) UI design
+B) Local prediction behavior
+C) Hardware behavior
+D) Network routing
+
+Answer: B
+Explanation: LIME explains local prediction behavior.
+
+Q51. What is the What-If Tool used for?
+A) Coding
+B) Deployment
+C) Data storage
+D) Interactive what-if testing
+
+Answer: D
+Explanation: The What-If Tool enables interactive what-if testing.
+
+================================================================================
+SECTION 8: BASIC STEPS FOR AI/ML TESTING TOOLS
+================================================================================
+
+Q52. What is the first step to use AI/ML testing tools?
+A) Train the model
+B) Collect data
+C) Deploy to production
+D) Install the tool
+
+Answer: D
+Explanation: The first step is to install the tool.
+
+Q53. After installation, what should you do?
+A) Import it in your code
+B) Restart computer
+C) Deploy immediately
+D) Delete files
+
+Answer: A
+Explanation: After installation, import the tool in your code.
+
+Q54. What comes after importing the tool?
+A) Write documentation
+B) Train model
+C) Load your dataset
+D) Deploy
+
+Answer: C
+Explanation: After importing, load your dataset.
+
+Q55. What should you select after loading data?
+A) Deployment environment
+B) The test suite (data tests or model tests)
+C) UI theme
+D) Hardware
+
+Answer: B
+Explanation: Select the test suite (data tests or model tests).
+
+Q56. After selecting tests, what should you do?
+A) Restart
+B) Run the automated tests
+C) Delete data
+D) Deploy
+
+Answer: B
+Explanation: After selecting tests, run the automated tests.
+
+Q57. What format can test reports be in?
+A) HTML/JSON reports
+B) Only XML
+C) Only PDF
+D) Only text
+
+Answer: A
+Explanation: Test reports can be viewed in HTML/JSON formats.
+
+Q58. After viewing reports, what should you do?
+A) Fix issues and retrain
+B) Deploy anyway
+C) Delete model
+D) Ignore issues
+
+Answer: A
+Explanation: After viewing reports, fix issues and retrain the model.
+
+Q59. What is the final integration step?
+A) No integration needed
+B) Integrate into CI/CD or production monitoring
+C) Delete everything
+D) Stop testing
+
+Answer: B
+Explanation: The final step is to integrate into CI/CD or production monitoring.
+
+================================================================================
+SECTION 9: AUTOMATION IN AI TESTING
+================================================================================
+
+Q60. What do Automated Data Quality Checks do?
+A) Deploy systems
+B) Train models
+C) Nothing
+D) Detect unexpected data changes and flag missing/noisy inputs
+
+Answer: D
+Explanation: Automated Data Quality Checks detect unexpected data changes and flag missing/noisy inputs.
+
+Q61. What does "garbage-in, garbage-out" mean?
+A) No relationship
+B) Garbage collection in code
+C) Good data produces bad results
+D) Poor input data leads to poor model outputs
+
+Answer: D
+Explanation: "Garbage-in, garbage-out" means poor input data leads to poor model outputs, which data quality checks prevent.
+
+Q62. What do Continuous Training/Testing Pipelines (MLOps) enable?
+A) No automation
+B) Retrain models, validate performance, deploy to production
+C) Manual deployment only
+D) One-time training only
+
+Answer: B
+Explanation: MLOps enables continuous retraining of models, validation of performance, and deployment to production.
+
+Q63. When is Synthetic Data Generation useful?
+A) Only for testing UI
+B) Never useful
+C) When data is limited, private/sensitive, or imbalanced
+D) With abundant data
+
+Answer: C
+Explanation: Synthetic Data Generation is useful when data is limited, private/sensitive, or imbalanced.
+
+Q64. What benefit does Testing-as-Code provide?
+A) No benefits
+B) Less consistency
+C) Version controlled, reproducible, consistent across teams
+D) More manual work
+
+Answer: C
+Explanation: Testing-as-Code is version controlled, reproducible, and consistent across teams.
+
+Q65. What do Automated Reporting systems provide?
+A) Only manual reports
+B) No reports
+C) No metrics
+D) Accuracy changes, drift alerts, error rates
+
+Answer: D
+Explanation: Automated Reporting provides accuracy changes, drift alerts, and error rates.
+
+================================================================================
+SECTION 10: CHALLENGES IN AI SYSTEM TESTING
+================================================================================
+
+Q66. What causes Non-Deterministic Behavior in ML?
+A) Perfect consistency
+B) Always same output
+C) Randomness in training, probabilistic models, floating-point differences
+D) No variation
+
+Answer: C
+Explanation: Non-Deterministic Behavior is caused by randomness in training, probabilistic models, and floating-point differences.
+
+Q67. What is the challenge with Lack of Explainability?
+A) Hard to know why a model made a decision
+B) Always clear
+C) Easy interpretation
+D) Perfect understanding
+
+Answer: A
+Explanation: Lack of Explainability means it's hard to know why a model made a decision.
+
+Q68. What happens with Evolving Data & Concept Drift?
+A) Real-world data constantly changes, causing AI models to degrade over time
+B) Models improve automatically
+C) Data never changes
+D) No impact
+
+Answer: A
+Explanation: Real-world data constantly changes (customer behavior, fraud patterns), causing AI models to degrade over time.
+
+Q69. What are Ethical & Fairness Concerns in ML?
+A) No testing needed
+B) Always fair
+C) Biased training data leads to unfair decisions; requires fairness testing
+D) No concerns exist
+
+Answer: C
+Explanation: Biased training data leads to unfair decisions, requiring fairness testing.
+
+Q70. What are Adversarial Attacks?
+A) Small manipulated changes that can fool AI systems
+B) No attacks possible
+C) No impact
+D) Helpful changes
+
+Answer: A
+Explanation: Adversarial Attacks involve small manipulated changes that can fool AI systems (e.g., changing pixels to misclassify stop signs).
+
+================================================================================
+SECTION 11: COMPONENTS OF ML TESTING - DATA TESTING
+================================================================================
+
+Q71. What is Data Testing?
+A) Testing models only
+B) Testing UI
+C) Evaluating input data quality and integrity before model training
+D) Testing hardware
+
+Answer: C
+Explanation: Data Testing is evaluating input data quality and integrity before model training.
+
+Q72. What does checking schema conformity ensure?
+A) Any format works
+B) Dataset matches expected structure—each column has correct type and valid ranges
+C) Random structure
+D) No structure
+
+Answer: B
+Explanation: Checking schema conformity ensures the dataset matches expected structure with correct types and valid ranges.
+
+Q73. Why detect class imbalance or missing data?
+A) Always balanced
+B) Not important
+C) Finds unequal class representation or incomplete records that could bias the model
+D) No impact
+
+Answer: C
+Explanation: Detecting class imbalance finds unequal class representation or incomplete records that could bias the model.
+
+Q74. Why identify data bias (gender, age, region)?
+A) Always fair
+B) No bias exists
+C) Detects hidden bias or unfair representation that can affect model fairness
+D) Not necessary
+
+Answer: C
+Explanation: Identifying data bias detects hidden bias or unfair representation that can affect model fairness.
+
+Q75. What does validating source consistency check?
+A) That incoming data matches expected source and is up to date
+B) Random sources
+C) Any source is fine
+D) Nothing
+
+Answer: A
+Explanation: Validating source consistency checks that incoming data matches the expected source and is up to date (no stale or duplicate feeds).
+
+================================================================================
+SECTION 12: COMPONENTS OF ML TESTING - MODEL TESTING
+================================================================================
+
+Q76. What is Model Testing?
+A) Testing networks
+B) Testing data only
+C) Verifying how accurately and reliably the model performs predictions
+D) Testing hardware
+
+Answer: C
+Explanation: Model Testing is verifying how accurately and reliably the model performs predictions across different datasets and scenarios.
+
+Q77. What metrics are tested in model accuracy?
+A) Only cost
+B) Accuracy, recall, precision, and F1-score
+C) Only speed
+D) Only size
+
+Answer: B
+Explanation: Model accuracy testing measures accuracy, recall, precision, and F1-score.
+
+Q78. What is overfitting?
+A) Model works poorly on all data
+B) Perfect performance
+C) Performs well on training but poorly on new data
+D) No training occurred
+
+Answer: C
+Explanation: Overfitting means the model performs well on training data but poorly on new data.
+
+Q79. What is underfitting?
+A) No impact
+B) Perfect performance
+C) Poor performance on both training and new data
+D) Good on new data only
+
+Answer: C
+Explanation: Underfitting means poor performance on both training and new data.
+
+Q80. What does testing robustness evaluate?
+A) Training speed
+B) How stable model predictions are when noise or manipulations are added
+C) Model size
+D) Cost
+
+Answer: B
+Explanation: Testing robustness evaluates how stable model predictions are when small noise or manipulations are added to inputs.
+
+Q81. What is A/B testing?
+A) Testing two datasets
+B) Comparing two model versions on live data to see which performs better
+C) No comparison
+D) Testing alphabets
+
+Answer: B
+Explanation: A/B testing compares two model versions (A vs B) on live data to see which performs better for users.
+
+Q82. Why ensure explainability via SHAP/LIME?
+A) No need
+B) Not important
+C) To understand why the model made certain predictions
+D) Only for documentation
+
+Answer: C
+Explanation: Explainability via SHAP/LIME helps understand why the model made certain predictions.
+
+================================================================================
+SECTION 13: COMPONENTS OF ML TESTING - PIPELINE & INTEGRATION
+================================================================================
+
+Q83. What is Pipeline Testing?
+A) Testing pipes
+B) Testing hardware
+C) Testing UI only
+D) Verifying every stage of the ML workflow functions correctly and reproducibly
+
+Answer: D
+Explanation: Pipeline Testing verifies that every stage of the ML workflow—from data ingestion to model output—functions correctly and reproducibly.
+
+Q84. What does validating data flow ensure?
+A) No flow
+B) Any flow works
+C) Random flow
+D) Data passes correctly through all stages (ingestion → cleaning → transformation → features)
+
+Answer: D
+Explanation: Validating data flow ensures data passes correctly through all stages from ingestion to feature creation.
+
+Q85. Why ensure preprocessing consistency?
+A) Different logic is better
+B) Not important
+C) Same preprocessing logic used in training is applied during inference
+D) No consistency needed
+
+Answer: C
+Explanation: Preprocessing consistency ensures the same logic used during training is applied to incoming data during inference.
+
+Q86. What is Integration Testing in ML?
+A) Ensuring deployed ML model integrates correctly with APIs, applications, and databases
+B) Testing isolation only
+C) Testing individual components only
+D) No integration
+
+Answer: A
+Explanation: Integration Testing ensures the deployed ML model integrates correctly with APIs, applications, and databases in real-world environments.
+
+Q87. What does validating model–API communication confirm?
+A) Nothing
+B) API endpoints return correct model predictions with expected input/output structure
+C) No validation needed
+D) Random responses
+
+Answer: B
+Explanation: It confirms that API endpoints return the correct model predictions with the expected input/output structure.
+
+Q88. Why check app and database connections?
+A) Not necessary
+B) Verifies predictions are stored, retrieved, and displayed correctly across app layers
+C) Random verification
+D) No checking needed
+
+Answer: B
+Explanation: It verifies that predictions are stored, retrieved, and displayed correctly across app layers.
+
+Q89. Why confirm version/environment consistency?
+A) No consistency needed
+B) Different versions are fine
+C) Not important
+D) Ensures same model version, preprocessing code, and dependencies in staging and production
+
+Answer: D
+Explanation: It ensures the same model version, preprocessing code, and dependencies are used in staging and production.
+
+================================================================================
+SECTION 14: TYPES OF TESTING IN ML
+================================================================================
+
+Q90. What is Unit Testing in ML?
+A) Testing hardware
+B) Testing networks
+C) Testing entire system
+D) Validating small, individual components like preprocessing functions
+
+Answer: D
+Explanation: Unit Testing validates small, individual components like preprocessing functions, metric calculations, or feature transformations.
+
+Q91. What is Data Validation Testing?
+A) Testing UI
+B) Testing models only
+C) Testing hardware
+D) Ensuring input data follows expected schema with no missing or invalid values
+
+Answer: D
+Explanation: Data Validation Testing ensures input data follows the expected schema, has no missing or invalid values, and hasn't drifted.
+
+Q92. What is Model Validation Testing?
+A) Testing data only
+B) Testing UI
+C) Testing code only
+D) Assessing the model's performance, fairness, and stability before deployment
+
+Answer: D
+Explanation: Model Validation Testing assesses the model's performance, fairness, and stability before deployment using metrics and experiments.
+
+Q93. What is Integration & System Testing in ML?
+A) Testing that all components (data pipelines, APIs, UI, model) work together
+B) No integration
+C) Testing individual components only
+D) Testing hardware only
+
+Answer: A
+Explanation: Integration & System Testing tests that all components (data pipelines, APIs, UI, and model) work together in a full end-to-end workflow.
+
+Q94. What is Regression Testing in ML?
+A) After retraining, ensuring previously working features haven't broken
+B) Testing new features only
+C) No retesting
+D) One-time testing
+
+Answer: A
+Explanation: Regression Testing, after retraining or code updates, ensures that previously working features or models haven't broken.
+
+Q95. What is Performance & Stress Testing in ML?
+A) Measuring scalability, latency, and resource consumption under high load
+B) Testing accuracy only
+C) Testing documentation
+D) Testing UI only
+
+Answer: A
+Explanation: Performance & Stress Testing measures scalability, latency, and resource consumption under high load or real-time conditions.
+
+================================================================================
+SECTION 15: KEY METRICS IN ML EVALUATION
+================================================================================
+
+Q96. What does Accuracy measure?
+A) Cost only
+B) Speed only
+C) Size only
+D) Correct predictions / Total predictions
+
+Answer: D
+Explanation: Accuracy = Correct predictions / Total predictions.
+
+Q97. When can Accuracy be misleading?
+A) With balanced classes only
+B) When classes are imbalanced
+C) Always accurate
+D) Never misleading
+
+Answer: B
+Explanation: Accuracy can be misleading when classes are imbalanced.
+
+Q98. What does Precision measure?
+A) True Positives / (True Positives + False Positives)
+B) Model size
+C) Total errors
+D) All predictions
+
+Answer: A
+Explanation: Precision = True Positives / (True Positives + False Positives).
+
+Q99. When is Precision especially important?
+A) Always the same
+B) Never important
+C) When false negatives are costly
+D) When false positives are costly (e.g., predicting disease when not present)
+
+Answer: D
+Explanation: Precision is especially important when false positives are costly—for example, predicting a disease that a patient doesn't have.
+
+Q100. What does Recall measure?
+A) Model training time
+B) True Positives / (True Positives + False Negatives)
+C) False positives
+D) Total predictions
+
+Answer: B
+Explanation: Recall = True Positives / (True Positives + False Negatives).
+
+Q101. When is Recall crucial?
+A) When false positives are costly
+B) Never important
+C) Always the same
+D) When missing a positive case is costly (e.g., failing to detect disease)
+
+Answer: D
+Explanation: Recall is crucial when missing a positive case is costly—for example, failing to detect a real disease case.
+
+Q102. What is the F1-score?
+A) Sum of precision and recall
+B) Product of precision and recall
+C) Difference of precision and recall
+D) Harmonic mean of Precision and Recall
+
+Answer: D
+Explanation: The F1 Score is the harmonic mean of Precision and Recall.
+
+Q103. What does a high F1 Score indicate?
+A) Poor performance
+B) Model performs well on both precision and recall
+C) Only recall is good
+D) Only precision is good
+
+Answer: B
+Explanation: A high F1 Score indicates the model performs well on both precision and recall.
+
+Q104. What is the F1 Score formula?
+A) P × R
+B) P + R
+C) P - R
+D) 2PR / (P + R)
+
+Answer: D
+Explanation: F1 Score = 2PR / (P + R), where P is Precision and R is Recall.
+
+Q105. What does ROC-AUC measure?
+A) Model size
+B) Cost
+C) Training time
+D) Trade-off between sensitivity and specificity
+
+Answer: D
+Explanation: ROC-AUC measures the trade-off between sensitivity and specificity.
+
+================================================================================
+SECTION 16: CONFUSION MATRIX & FAIRNESS METRICS
+================================================================================
+
+Q106. In a confusion matrix, what is a True Positive?
+A) Predicted Yes, Actually Yes
+B) Predicted Yes, Actually No
+C) Predicted No, Actually Yes
+D) Predicted No, Actually No
+
+Answer: A
+Explanation: True Positive is when prediction is Yes and actual is Yes (correctly detected).
+
+Q107. What is a False Positive?
+A) Predicted Yes, Actually No
+B) Predicted Yes, Actually Yes
+C) Predicted No, Actually No
+D) Predicted No, Actually Yes
+
+Answer: A
+Explanation: False Positive is when prediction is Yes but actual is No.
+
+Q108. What is a False Negative?
+A) Predicted No, Actually No
+B) Predicted Yes, Actually No
+C) Predicted No, Actually Yes
+D) Predicted Yes, Actually Yes
+
+Answer: C
+Explanation: False Negative is when prediction is No but actual is Yes (missed case).
+
+Q109. What is a True Negative?
+A) Predicted Yes, Actually Yes
+B) Predicted No, Actually Yes
+C) Predicted No, Actually No
+D) Predicted Yes, Actually No
+
+Answer: C
+Explanation: True Negative is when prediction is No and actual is No (correctly rejected).
+
+Q110. What is Demographic Parity?
+A) No consideration of groups
+B) Unequal results for groups
+C) Equal results for all groups
+D) Random results
+
+Answer: C
+Explanation: Demographic Parity means equal results for all groups (e.g., 70% loan approval for both men and women).
+
+Q111. What is Equal Opportunity?
+A) Equal chance for qualified groups
+B) Random chance
+C) Unequal chances
+D) No opportunity
+
+Answer: A
+Explanation: Equal Opportunity means equal chance for qualified groups (e.g., both male/female qualified applicants approved at 90%).
+
+Q112. What does drift detection check?
+A) Training speed
+B) Model size
+C) If data or model behavior has changed over time
+D) Nothing
+
+Answer: C
+Explanation: Drift detection checks if data or model behavior has changed over time.
+
+================================================================================
+SECTION 17: COMPREHENSIVE TESTING QUESTIONS
+================================================================================
+
+Q113. What is the main goal of testing in a Machine Learning system?
+A) To increase training speed
+B) To reduce storage size
+C) To ensure data, model, and system work correctly and reliably
+D) To make the code look cleaner
+
+Answer: C
+Explanation: The main goal is to ensure data, model, and system work correctly and reliably at all levels.
+
+Q114. Which type of testing checks if new model updates haven't broken existing features?
+A) Integration Testing
+B) Regression Testing
+C) Performance Testing
+D) Unit Testing
+
+Answer: B
+Explanation: Regression Testing ensures that retraining or updates don't break previously working features.
+
+Q115. What do SHAP and LIME help with in model testing?
+A) Detecting data drift
+B) Explaining how and why a model made a prediction
+C) Improving accuracy
+D) Increasing precision
+
+Answer: B
+Explanation: SHAP and LIME are explainability tools that reveal which features most influenced a model's decision.
+
+================================================================================
+SECTION 18: CASE STUDIES - SELF-DRIVING CARS
+================================================================================
+
+Q116. What is the testing focus for self-driving car vision models?
+A) Only network speed
+B) Object detection accuracy, pedestrian tracking, sensor fusion reliability
+C) Only documentation
+D) Only UI testing
+
+Answer: B
+Explanation: Testing focuses on object detection accuracy, pedestrian tracking, lane recognition, sensor fusion (camera + radar + LiDAR), and robustness to conditions.
+
+Q117. What testing methods are used for self-driving cars?
+A) Only unit tests
+B) No testing
+C) Simulation testing (CARLA, AirSim), adversarial attacks, hardware-in-the-loop
+D) Manual testing only
+
+Answer: C
+Explanation: Methods include simulation testing in CARLA/AirSim/LGSVL, adversarial image attacks, replay testing, corner-case testing, and hardware-in-the-loop.
+
+Q118. What is the goal of self-driving car testing?
+A) Reduce costs only
+B) Validate perception and control pipelines before real-world deployment
+C) No specific goal
+D) Faster training
+
+Answer: B
+Explanation: The goal is to validate perception and control pipelines before real-world deployment.
+
+================================================================================
+SECTION 19: CASE STUDIES - CHATBOT & CREDIT SCORING
+================================================================================
+
+Q119. What is the testing focus for chatbots?
+A) Response accuracy, context retention, and toxicity control
+B) Network speed only
+C) UI design only
+D) Hardware only
+
+Answer: A
+Explanation: Chatbot testing focuses on response accuracy, context retention, and toxicity control.
+
+Q120. What methods are used for chatbot testing?
+A) No automation
+B) No testing
+C) Automated conversation replay, intent coverage tests, bias and toxicity filter evaluation
+D) Manual chat only
+
+Answer: C
+Explanation: Methods include automated conversation replay, intent coverage tests, and bias/toxicity filter evaluation using datasets like ToxiGen.
+
+Q121. What is the testing focus for credit scoring models?
+A) Cost only
+B) Speed only
+C) Fairness and interpretability across demographics
+D) UI design
+
+Answer: C
+Explanation: Credit scoring testing focuses on fairness and interpretability across demographics.
+
+Q122. What methods are used for credit scoring testing?
+A) Accuracy testing, fairness & bias testing, "what-if" tests using SHAP or LIME
+B) Random testing
+C) Only unit tests
+D) No testing
+
+Answer: A
+Explanation: Methods include accuracy testing, fairness & bias testing, and "what-if"/explainability tests using SHAP or LIME.
+
+Q123. What is the goal of credit scoring model testing?
+A) Prevent bias and ensure transparent decision making in finance
+B) No specific goal
+C) Faster processing
+D) Lower costs only
+
+Answer: A
+Explanation: The goal is to prevent bias and ensure transparent decision-making in finance.
+
+================================================================================
+SECTION 20: FUTURE OF ML SYSTEM TESTING
+================================================================================
+
+Q124. What new AI models require testing for factual accuracy?
+A) No new models
+B) Only traditional models
+C) Generative AI systems like ChatGPT, Gemini, and DALL-E
+D) None
+
+Answer: C
+Explanation: New AI models like ChatGPT, Gemini, and DALL-E require testing for factual accuracy, content safety, and hallucination control.
+
+Q125. What is Red-team prompt testing?
+A) Random testing
+B) Simulating malicious or tricky user inputs
+C) Only happy path testing
+D) No testing
+
+Answer: B
+Explanation: Red-team prompt testing simulates malicious or tricky user inputs to test generative AI systems.
+
+Q126. What is Human-in-the-loop validation?
+A) No human involvement
+B) Fully automated
+C) No validation
+D) Human validation for realistic responses
+
+Answer: D
+Explanation: Human-in-the-loop validation involves humans validating realistic responses from AI systems.
+
+Q127. What do Responsible AI frameworks cover?
+A) Only cost
+B) Only speed
+C) Only performance
+D) Fairness, transparency, and privacy
+
+Answer: D
+Explanation: Responsible AI frameworks cover fairness, transparency, and privacy, going beyond just performance.
+
+Q128. What tools support Responsible AI?
+A) No automation
+B) Only manual tools
+C) IBM AI Fairness 360, Google Responsible AI Toolkit, Microsoft Fairlearn
+D) No tools exist
+
+Answer: C
+Explanation: Tools include IBM AI Fairness 360, Google Responsible AI Toolkit, and Microsoft Fairlearn.
+
+Q129. What is the goal of Responsible AI testing?
+A) Smaller models
+B) Faster models
+C) No specific goal
+D) Build trustworthy AI that complies with ethics and legal regulations
+
+Answer: D
+Explanation: The goal is to build trustworthy AI that complies with ethics and legal regulations (GDPR, EU AI Act).
+
+Q130. What does Continuous Monitoring After Deployment involve?
+A) Manual checks only
+B) Real-time monitoring to detect drift and performance degradation
+C) No monitoring
+D) One-time check
+
+Answer: B
+Explanation: Continuous Monitoring involves testing models in production through real-time monitoring to detect data drift and concept drift automatically.
+
+Q131. What is used for continuous monitoring?
+A) MLOps pipelines (Kubeflow, MLflow, Evidently AI) with performance alert systems
+B) Manual logs only
+C) No automation
+D) No tools
+
+Answer: A
+Explanation: MLOps pipelines like Kubeflow, MLflow, and Evidently AI are used with performance alert systems.
+
+Q132. When is Synthetic Data useful?
+A) When real data is scarce or sensitive
+B) Never useful
+C) Only for training
+D) With abundant data
+
+Answer: A
+Explanation: Synthetic Data is useful for training and testing when real data is scarce or sensitive.
+
+Q133. What does Synthetic Data enable?
+A) Testing rare events like accidents, fraud, or medical anomalies
+B) Only normal scenarios
+C) Nothing special
+D) No benefits
+
+Answer: A
+Explanation: Synthetic Data enables testing rare events like accidents, fraud, or medical anomalies.
+
+Q134. What tools support synthetic data generation?
+A) No tools
+B) No automation
+C) Only manual tools
+D) CARLA (self-driving simulation) and Unity Perception Toolkit
+
+Answer: D
+Explanation: Tools include CARLA for self-driving simulation and Unity Perception Toolkit.
+
+Q135. What are Self-Testing AI Systems?
+A) No self-testing capability
+B) No automation
+C) Always need human testing
+D) AI models that can evaluate their own outputs and trigger corrections
+
+Answer: D
+Explanation: Self-Testing AI Systems are AI models that can evaluate their own outputs and trigger automatic corrections or retraining.
+
+Q136. What approaches support self-testing AI?
+A) Random approaches
+B) No specific approaches
+C) Only supervised learning
+D) Meta-learning and reinforcement learning
+
+Answer: D
+Explanation: Self-testing AI involves meta-learning and reinforcement learning approaches.
+
+Q137. What is the goal of self-testing AI?
+A) Achieve autonomous AI systems that self-diagnose and self-heal in real time
+B) Slower systems
+C) No specific goal
+D) Require more human intervention
+
+Answer: A
+Explanation: The goal is to achieve autonomous AI systems that self-diagnose and self-heal in real time.
+
+================================================================================
+SECTION 21: CONCLUSION & KEY TAKEAWAYS
+================================================================================
+
+Q138. Why is ML system testing essential?
+A) Only for large companies
+B) For ensuring accuracy, safety, fairness, and reliability
+C) Optional activity
+D) Not essential
+
+Answer: B
+Explanation: ML system testing is essential for ensuring accuracy, safety, fairness, and reliability.
+
+Q139. What unique challenges must ML testing address?
+A) No special challenges
+B) No challenges
+C) Only simple bugs
+D) Probabilistic behavior, data drift, bias, and lack of explainability
+
+Answer: D
+Explanation: Testing must address unique challenges such as probabilistic behavior, data drift, bias, and lack of explainability.
+
+Q140. What does modern ML testing combine?
+A) Only unit testing
+B) Only model testing
+C) No combination
+D) Data validation, model evaluation, pipeline testing, and continuous monitoring
+
+Answer: D
+Explanation: Modern ML testing combines data validation, model evaluation, pipeline testing, and continuous monitoring.
+
+Q141. What are future trends in ML testing?
+A) Only traditional testing
+B) No trends
+C) Elimination of testing
+D) Ethical AI testing, generative AI evaluation, self-testing AI, synthetic data simulation
+
+Answer: D
+Explanation: Future trends include ethical AI testing, generative AI evaluation, self-testing AI systems, and synthetic data simulation.
+
+Q142. What is the key takeaway about AI systems?
+A) Testing is optional
+B) AI systems are only as trustworthy as the rigor and quality of their testing
+C) Only performance matters
+D) Testing doesn't matter
+
+Answer: B
+Explanation: The key takeaway is that AI systems are only as trustworthy as the rigor and quality of their testing.
+
+================================================================================
+END OF GROUP 8 QUESTIONS
+Total Questions: 142
+================================================================================

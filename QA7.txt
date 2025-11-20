@@ -1,0 +1,1336 @@
+GROUP 7 - OBJECT-ORIENTED SOFTWARE TESTING (OOST)
+Multiple Choice Questions by Topic and Presenter
+
+================================================================================
+SECTION 1: INTRODUCTION TO OOST (Akshay Prassanna Sivaprakash)
+================================================================================
+
+Q1. What is Object-Oriented Software Testing (OOST)?
+A) Applying testing concepts specifically to object-oriented programs organized into classes
+B) Testing hardware
+C) Testing only functions
+D) Manual testing only
+
+Answer: A
+Explanation: OOST applies testing concepts specifically to object-oriented programs, where code is organized into classes that interact through objects and messages.
+
+Q2. Why is modern software increasingly object-oriented?
+A) It requires less testing
+B) It relies on interacting classes rather than procedural functions
+C) It's easier to write
+D) It's older technology
+
+Answer: B
+Explanation: Modern software is increasingly object-oriented, relying on interacting classes rather than procedural functions.
+
+Q3. What is the goal of OOST?
+A) To reduce development time only
+B) To ensure individual classes, object collaborations, and reused behaviors perform correctly
+C) To eliminate all bugs instantly
+D) To test only syntax
+
+Answer: B
+Explanation: The goal is to ensure that individual classes, object collaborations, and reused behaviors perform correctly under all conditions.
+
+Q4. What does OOST adapt testing methods to handle?
+A) Network issues only
+B) Encapsulation, inheritance, and polymorphism in complex systems
+C) Only syntax errors
+D) Hardware failures
+
+Answer: B
+Explanation: OOST adapts testing methods to handle encapsulation, inheritance, and polymorphism in complex systems.
+
+Q5. What is a key difference between traditional and OO testing?
+A) Both check only syntax
+B) No difference
+C) Traditional checks behaviors, OO checks functions
+D) Traditional checks functions, OO checks behaviors
+
+Answer: D
+Explanation: Traditional testing checks functions; Object-Oriented testing checks behaviors.
+
+Q6. What does OO testing focus on verifying?
+A) Documentation
+B) Only inputs
+C) Only outputs
+D) State, behavior, and interactions of objects
+
+Answer: D
+Explanation: Tests focus on verifying the state, behavior, and interactions of objects rather than single procedural functions.
+
+Q7. What does OOST encourage?
+A) No automation
+B) Monolithic testing
+C) Manual testing only
+D) Modular, reusable, and automated testing supporting agile and CI/CD
+
+Answer: D
+Explanation: OOST encourages modular, reusable, and automated testing that supports agile and CI/CD environments.
+
+================================================================================
+SECTION 2: TRADITIONAL VS. OO TESTING
+================================================================================
+
+Q8. How is traditional testing structured?
+A) Class-driven
+B) Random
+C) Object-based
+D) Linear, function-driven
+
+Answer: D
+Explanation: Traditional testing is structured as linear and function-driven, testing individual functions or procedures.
+
+Q9. What is the flow in traditional testing?
+A) Class → Object → Behavior
+B) Object → State → Method
+C) Random flow
+D) Input → Process → Output (fixed flow)
+
+Answer: D
+Explanation: Traditional testing follows Input → Process → Output with a fixed flow.
+
+Q10. When does traditional testing fail?
+A) Only in production
+B) Always
+C) When systems depend on hidden states or class hierarchies
+D) Never
+
+Answer: C
+Explanation: Traditional testing works well for static, predictable logic but fails when systems depend on hidden states or class hierarchies.
+
+Q11. What does OO testing consider that traditional testing doesn't?
+A) Nothing different
+B) Only outputs
+C) Inheritance, polymorphism, and encapsulation
+D) Only inputs
+
+Answer: C
+Explanation: OO testing considers inheritance, polymorphism, and encapsulation, which traditional testing doesn't address.
+
+Q12. What does OO testing verify about derived classes?
+A) Color schemes
+B) Nothing special
+C) Behavior changes across derived classes
+D) Only syntax
+
+Answer: C
+Explanation: OO testing verifies behavior changes across derived classes.
+
+Q13. What does OO testing focus on besides code paths?
+A) Only documentation
+B) State management, inheritance correctness, and runtime method binding
+C) User interface colors
+D) Nothing else
+
+Answer: B
+Explanation: Testing extends beyond code paths to include state management, inheritance correctness, and runtime method binding.
+
+================================================================================
+SECTION 3: CORE CHARACTERISTICS OF OO SOFTWARE
+================================================================================
+
+Q14. What is Encapsulation?
+A) Exposing all data
+B) Data and logic bundled together inside a class
+C) No data protection
+D) Random data access
+
+Answer: B
+Explanation: Encapsulation means data and logic are bundled together inside a class.
+
+Q15. How should encapsulated classes be tested?
+A) By accessing private data directly
+B) Not tested at all
+C) Via public interfaces; validate that private state changes produce correct output
+D) Only through documentation
+
+Answer: C
+Explanation: Test via public interfaces and validate that private state changes produce correct output.
+
+Q16. What is Inheritance?
+A) No relationship between classes
+B) Copying code manually
+C) Random code reuse
+D) Classes derive behavior and properties from parent classes
+
+Answer: D
+Explanation: Inheritance means classes derive behavior and properties from parent classes.
+
+Q17. What should be verified in inheritance testing?
+A) Method overriding and behavior consistency across hierarchy
+B) Only documentation
+C) Only syntax
+D) Nothing special
+
+Answer: A
+Explanation: Verify method overriding and behavior consistency across the hierarchy.
+
+Q18. What is Polymorphism?
+A) Same operation always behaves the same
+B) No operations
+C) Random behavior
+D) Same operation behaves differently based on object type
+
+Answer: D
+Explanation: Polymorphism means the same operation behaves differently based on object type.
+
+Q19. What must be ensured in polymorphism testing?
+A) No testing needed
+B) Only compile-time checks
+C) Correct method binding at runtime and proper output per object instance
+D) Nothing
+
+Answer: C
+Explanation: Ensure correct method binding at runtime and proper output per object instance.
+
+Q20. What is Dynamic Binding?
+A) Compile-time only
+B) The method invoked is determined during execution
+C) No binding occurs
+D) Static binding only
+
+Answer: B
+Explanation: Dynamic Binding means the method invoked is determined during execution (runtime).
+
+Q21. How should dynamic binding be tested?
+A) Through documentation only
+B) Only at compile time
+C) Not tested
+D) Test runtime dispatch paths using multiple derived objects
+
+Answer: D
+Explanation: Test runtime dispatch paths using multiple derived objects.
+
+================================================================================
+SECTION 4: COMMON FAULT TYPES IN OO SYSTEMS
+================================================================================
+
+Q22. What are Initialization Faults?
+A) Object constructors fail to properly initialize attributes, causing null references
+B) Perfect initialization always
+C) No initialization needed
+D) Always correct
+
+Answer: A
+Explanation: Initialization Faults occur when object constructors fail to properly initialize attributes, causing null references or invalid states.
+
+Q23. What are Method Overriding Faults?
+A) Subclass redefines parent method incorrectly, violating expected output
+B) No overriding possible
+C) Always correct
+D) Perfect overriding always
+
+Answer: A
+Explanation: Method Overriding Faults occur when a subclass redefines a parent method incorrectly, violating expected output or data flow.
+
+Q24. What are Inheritance Anomalies?
+A) No inheritance possible
+B) Always correct
+C) Perfect inheritance always
+D) Inconsistent reuse - subclass inherits unused attributes or skips necessary overrides
+
+Answer: D
+Explanation: Inheritance Anomalies involve inconsistent reuse where a subclass inherits unused attributes or skips necessary overrides.
+
+Q25. What are Polymorphic Dispatch Faults?
+A) Perfect dispatch always
+B) Wrong method version invoked at runtime due to incorrect binding or type casting
+C) Always correct
+D) No dispatch occurs
+
+Answer: B
+Explanation: Polymorphic Dispatch Faults occur when the wrong method version is invoked at runtime due to incorrect binding or type casting.
+
+Q26. What are State Transition Faults?
+A) No state exists
+B) Always correct
+C) Object methods invoked in invalid order (e.g., "logout()" before "login()")
+D) Perfect transitions always
+
+Answer: C
+Explanation: State Transition Faults occur when object methods are invoked in invalid order.
+
+Q27. What are Message Interaction Faults?
+A) Always correct
+B) Perfect communication always
+C) Broken communication between collaborating objects causing incorrect data passing
+D) No interaction occurs
+
+Answer: C
+Explanation: Message Interaction Faults involve broken communication between collaborating objects, leading to incorrect data passing or method sequence.
+
+================================================================================
+SECTION 5: TESTING LEVELS IN OO SYSTEMS
+================================================================================
+
+Q28. What does unit testing target in OO systems?
+A) Individual classes and methods, ensuring encapsulated logic functions correctly
+B) Entire system
+C) Networks only
+D) Hardware
+
+Answer: A
+Explanation: Unit testing targets individual classes and methods, ensuring that encapsulated logic, constructors, and internal states function correctly in isolation.
+
+Q29. What does integration testing examine?
+A) Individual classes only
+B) Hardware only
+C) How classes collaborate through shared interfaces, validating message passing
+D) Documentation
+
+Answer: C
+Explanation: Integration testing examines how classes collaborate through shared interfaces, validating message passing and data exchange between objects.
+
+Q30. What does system testing evaluate?
+A) Only unit tests
+B) The entire application as a cohesive whole, confirming all components interact
+C) One class only
+D) Nothing
+
+Answer: B
+Explanation: System testing evaluates the entire application as a cohesive whole, confirming that all components interact harmoniously.
+
+Q31. What is the purpose of regression testing in OO systems?
+A) Re-execute prior tests to detect side effects from inheritance or polymorphic hierarchies
+B) No purpose
+C) Replace all other testing
+D) Test new features only
+
+Answer: A
+Explanation: Regression testing re-executes prior tests to detect any side effects that might have propagated through inheritance or polymorphic hierarchies.
+
+Q32. What does acceptance testing verify?
+A) Code syntax only
+B) System's observable behavior aligns with user expectations and real-world requirements
+C) Only technical specs
+D) Nothing
+
+Answer: B
+Explanation: Acceptance testing verifies that the system's observable behavior aligns with user expectations and real-world requirements.
+
+================================================================================
+SECTION 6: OO TESTING IN THE SDLC
+================================================================================
+
+Q33. What happens in the Requirements Phase?
+A) Identify testable requirements and map them to OO design elements
+B) Only coding
+C) Only deployment
+D) No testing planning
+
+Answer: A
+Explanation: In the Requirements Phase, identify testable requirements and map them to OO design elements (classes, relationships, behaviors).
+
+Q34. What happens in the Design Phase?
+A) Only coding
+B) No testing activities
+C) Derive test plans from UML class and sequence diagrams
+D) Only documentation
+
+Answer: C
+Explanation: In the Design Phase, derive test plans from UML class and sequence diagrams.
+
+Q35. What should be done in the Implementation Phase?
+A) Only planning
+B) No testing
+C) Only design
+D) Apply unit testing to verify individual classes and methods
+
+Answer: D
+Explanation: In the Implementation Phase, apply unit testing to verify individual classes and methods.
+
+Q36. What occurs in the Integration & System Testing Phase?
+A) No integration
+B) Only unit testing
+C) Only documentation
+D) Combine tested classes into modules and test object interactions
+
+Answer: D
+Explanation: Combine tested classes into modules and test object interactions, message flows, and data consistency.
+
+Q37. What happens in the Maintenance Phase?
+A) Only documentation
+B) Conduct regression tests after updates and automate test execution in CI/CD
+C) No testing
+D) Only new features
+
+Answer: B
+Explanation: In the Maintenance Phase, conduct regression tests after updates, refactors, or inherited code changes, and automate test execution in CI/CD pipelines.
+
+================================================================================
+SECTION 7: CASE STUDY - E-COMMERCE REGRESSION TESTING
+================================================================================
+
+Q38. What was the context of the e-commerce case study?
+A) OO E-Commerce application with classes for Product, Cart, Discount, Payment
+B) No automation
+C) Hardware testing
+D) Non-OO system
+
+Answer: A
+Explanation: An Object-Oriented E-Commerce application built using Java classes for Product, Cart, Discount, Payment, and OrderManager.
+
+Q39. What problem occurred in the case study?
+A) Perfect system
+B) No problems
+C) Users reported incorrect totals at checkout after a Discount class update
+D) No updates made
+
+Answer: C
+Explanation: After an updated Discount class was introduced, users began reporting incorrect totals at checkout.
+
+Q40. What was the root cause in the case study?
+A) Network issue
+B) Hardware failure
+C) No cause found
+D) Missing call to super.applyDiscount(), breaking inheritance behavior
+
+Answer: D
+Explanation: Failure traced to a missing call to super.applyDiscount(), breaking inheritance behavior.
+
+Q41. What was the result of applying OOST?
+A) No testing performed
+B) Automated regression suite caught the anomaly before production
+C) Problem not fixed
+D) System crashed
+
+Answer: B
+Explanation: The automated regression suite caught the anomaly before production, demonstrating the effectiveness of OOST.
+
+Q42. Which OOST principle did the case study demonstrate?
+A) Only manual testing
+B) Importance of preserving class hierarchy integrity through regression testing
+C) No automation needed
+D) No principles
+
+Answer: B
+Explanation: The case study demonstrated the effectiveness of OOST in preserving class hierarchy integrity.
+
+================================================================================
+SECTION 8: INHERITANCE & POLYMORPHISM TESTING
+================================================================================
+
+Q43. What is the goal of Inheritance Testing?
+A) Ensure derived classes preserve contracts defined by parent classes
+B) No testing needed
+C) Ignore parent classes
+D) Test only child classes
+
+Answer: A
+Explanation: Inheritance Testing ensures derived classes preserve the contracts defined by parent classes.
+
+Q44. What should be verified in inherited attributes?
+A) Never tested
+B) That inherited attributes are correctly initialized
+C) Only in parent
+D) Nothing
+
+Answer: B
+Explanation: Verify that inherited attributes are correctly initialized.
+
+Q45. What should be checked for overridden methods?
+A) Nothing
+B) Behavioral equivalence
+C) Never checked
+D) Only syntax
+
+Answer: B
+Explanation: Check overridden methods for behavioral equivalence.
+
+Q46. When should regression tests be run in inheritance?
+A) Only at deployment
+B) Never
+C) Whenever base-class logic changes
+D) Only once
+
+Answer: C
+Explanation: Run regression tests whenever base-class logic changes.
+
+Q47. What is the goal of Polymorphism Testing?
+A) Ignore runtime behavior
+B) Validate dynamic method dispatch
+C) Test only static methods
+D) No testing needed
+
+Answer: B
+Explanation: Polymorphism Testing validates dynamic method dispatch.
+
+Q48. What should polymorphism tests confirm?
+A) Correct method resolution during execution (virtual or overridden)
+B) Only compile-time
+C) No confirmation needed
+D) Nothing
+
+Answer: A
+Explanation: Confirm correct method resolution during execution (virtual or overridden).
+
+Q49. How should polymorphic calls be tested?
+A) Design test suites with multiple object instances of a base class
+B) Not tested
+C) No design needed
+D) Only one instance
+
+Answer: A
+Explanation: Design test suites with multiple object instances of a base class.
+
+================================================================================
+SECTION 9: UNIT & INTEGRATION TESTING (Kaushick Suresh)
+================================================================================
+
+Q50. How does OO unit testing differ from procedural testing?
+A) No difference
+B) Simpler in OO
+C) OO involves both structural and behavioral validation, not just functional correctness
+D) No validation needed
+
+Answer: C
+Explanation: OO Unit Testing involves both structural and behavioral validation—not just functional correctness.
+
+Q51. What must tests confirm in OO unit testing?
+A) State correctness after method execution and behavior consistency
+B) Only documentation
+C) Nothing
+D) Only syntax
+
+Answer: A
+Explanation: Tests must confirm state correctness after method execution, behavior consistency across inherited methods, and interaction integrity.
+
+Q52. What is the Encapsulation Barrier challenge?
+A) No challenge exists
+B) Everything is public
+C) Private attributes limit visibility into object state
+D) No encapsulation
+
+Answer: C
+Explanation: Private attributes limit visibility into object state; tests must infer correctness through public methods and outputs.
+
+Q53. What is the Inheritance Dependencies challenge?
+A) No testing needed
+B) Base and derived classes must be tested together
+C) No dependencies
+D) Test separately only
+
+Answer: B
+Explanation: Base and derived classes must be tested together, and overridden methods can break parent contracts if not validated.
+
+Q54. What is the Polymorphism Uncertainty challenge?
+A) No testing needed
+B) No uncertainty
+C) Same method call may trigger different behaviors depending on runtime type
+D) Always the same behavior
+
+Answer: C
+Explanation: The same method call may trigger different behaviors depending on the runtime type, requiring multi-instance testing.
+
+Q55. Why is Inter-Class Coupling a challenge?
+A) No dependencies
+B) All classes independent
+C) No coupling exists
+D) Classes often rely on others to function, requiring mocking and dependency injection
+
+Answer: D
+Explanation: Classes often rely on others to function (e.g., Order → PaymentService), so mocking and dependency injection are essential for isolation.
+
+Q56. What is the Object State & Lifecycle challenge?
+A) Simple state management
+B) No lifecycle
+C) Objects persist across method calls, making state setup and teardown complex
+D) No state exists
+
+Answer: C
+Explanation: Objects persist across method calls, making state setup and teardown complex and requiring controlled initialization and cleanup.
+
+================================================================================
+SECTION 10: AAA PATTERN & FIRST PRINCIPLES
+================================================================================
+
+Q57. What does AAA stand for in testing?
+A) All Automated Actions
+B) Always Add Assertions
+C) Arrange – Act – Assert
+D) Automated Acceptance Analysis
+
+Answer: C
+Explanation: AAA stands for Arrange – Act – Assert pattern for structuring unit tests.
+
+Q58. What happens in the Arrange phase?
+A) Verify results
+B) Clean up
+C) Set up the necessary objects, mocks, and data
+D) Execute test
+
+Answer: C
+Explanation: Arrange: Set up the necessary objects, mocks, and data.
+
+Q59. What happens in the Act phase?
+A) Execute the method under test
+B) Verify results
+C) Set up data
+D) Clean up
+
+Answer: A
+Explanation: Act: Execute the method under test.
+
+Q60. What happens in the Assert phase?
+A) Execute method
+B) Clean up only
+C) Verify that the outcome matches the expected behavior
+D) Set up data
+
+Answer: C
+Explanation: Assert: Verify that the outcome matches the expected behavior.
+
+Q61. What does the 'F' in FIRST principles stand for?
+A) Functional
+B) Final
+C) Fast
+D) Flexible
+
+Answer: C
+Explanation: F – Fast: Run quickly for immediate feedback.
+
+Q62. What does the 'I' in FIRST principles stand for?
+A) Isolated
+B) Incomplete
+C) Immediate
+D) Integrated
+
+Answer: A
+Explanation: I – Isolated: One test → one responsibility.
+
+Q63. What does the 'R' in FIRST principles stand for?
+A) Reduced
+B) Redundant
+C) Random
+D) Repeatable
+
+Answer: D
+Explanation: R – Repeatable: Produces the same result every time.
+
+Q64. What does the 'S' in FIRST principles stand for?
+A) Self-Validating
+B) Slow
+C) Simple
+D) Scalable
+
+Answer: A
+Explanation: S – Self-Validating: Pass/fail automatically verified.
+
+Q65. What does the 'T' in FIRST principles stand for?
+A) Timely
+B) Tested
+C) Terminal
+D) Technical
+
+Answer: A
+Explanation: T – Timely: Written early in development (before code changes).
+
+================================================================================
+SECTION 11: TEST DOUBLES & MOCKING
+================================================================================
+
+Q66. What is the purpose of Mock Objects?
+A) Simulate collaborator behavior
+B) Store data
+C) Document tests
+D) Run production code
+
+Answer: A
+Explanation: Mock Objects simulate collaborator behavior to verify method calls and interactions.
+
+Q67. What do Stubs do?
+A) Return predefined responses
+B) Execute real code
+C) Verify interactions
+D) Store data
+
+Answer: A
+Explanation: Stubs return predefined responses to validate control flow.
+
+Q68. What are Fakes?
+A) Lightweight implementations like in-memory DB replacing SQL
+B) No implementation
+C) Real implementations
+D) Complex implementations
+
+Answer: A
+Explanation: Fakes are lightweight implementations, like an in-memory database replacing SQL.
+
+Q69. What is Dependency Injection?
+A) Removing dependencies
+B) Creating more dependencies
+C) Ignoring dependencies
+D) Supplying controlled dependencies to classes
+
+Answer: D
+Explanation: Dependency Injection supplies controlled dependencies to classes for isolated testing.
+
+Q70. What do Spies do?
+A) Nothing
+B) Store data
+C) Record method calls for analysis
+D) Execute code
+
+Answer: C
+Explanation: Spies record method calls for analysis to verify usage frequency and parameters.
+
+================================================================================
+SECTION 12: INTEGRATION TESTING STRATEGIES
+================================================================================
+
+Q71. What is Top-Down Integration?
+A) Random integration
+B) No integration
+C) Start with low-level classes
+D) Begin with high-level controller classes, replacing unimplemented subclasses with stubs
+
+Answer: D
+Explanation: Top-Down Integration begins with high-level controller classes and replaces unimplemented subclasses with stubs.
+
+Q72. When is Top-Down Integration useful?
+A) Never
+B) When UI or service orchestration logic is complete early
+C) Only for small projects
+D) Always
+
+Answer: B
+Explanation: Top-Down is useful when UI or service orchestration logic is complete early.
+
+Q73. What is Bottom-Up Integration?
+A) No integration
+B) Random integration
+C) Start with low-level, utility, or data classes using drivers
+D) Start with high-level classes
+
+Answer: C
+Explanation: Bottom-Up Integration starts with low-level, utility, or data classes and uses drivers to simulate higher-level calls.
+
+Q74. What is Sandwich (Hybrid) Integration?
+A) Combines both top-down and bottom-up approaches simultaneously
+B) No integration
+C) Only top-down
+D) Only bottom-up
+
+Answer: A
+Explanation: Sandwich Integration combines both top-down and bottom-up approaches simultaneously.
+
+Q75. What is an advantage of Sandwich Integration?
+A) Parallel testing possible
+B) Simple coordination
+C) Slower testing
+D) No benefits
+
+Answer: A
+Explanation: Sandwich Integration allows parallel testing, though coordination complexity is a trade-off.
+
+================================================================================
+SECTION 13: COUPLING & COHESION
+================================================================================
+
+Q76. What does CBO (Coupling Between Objects) measure?
+A) How many classes a given class is connected to
+B) Number of methods
+C) Code length
+D) Code complexity
+
+Answer: A
+Explanation: CBO measures how many classes a given class is connected to.
+
+Q77. What is the ideal CBO value?
+A) >20
+B) No limit
+C) ≤ 6
+D) >50
+
+Answer: C
+Explanation: Ideal CBO is ≤ 6; lower values make integration simpler.
+
+Q78. How does high coupling affect testing?
+A) No effect
+B) Makes it easier
+C) Eliminates testing
+D) Increases testing complexity because changes ripple across multiple dependencies
+
+Answer: D
+Explanation: High coupling increases testing complexity because changes ripple across multiple dependencies.
+
+Q79. What does LCOM (Lack of Cohesion of Methods) measure?
+A) Number of methods
+B) How closely related the methods of a class are
+C) Code length
+D) Number of classes
+
+Answer: B
+Explanation: LCOM measures how closely related the methods of a class are.
+
+Q80. What is the ideal LCOM value?
+A) No ideal value
+B) ≥ 0.7
+C) Low
+D) 0
+
+Answer: B
+Explanation: Ideal LCOM is ≥ 0.7; higher values indicate focused responsibilities.
+
+================================================================================
+SECTION 14: ADVANCED OO TESTING (Arfan Basha Shaik)
+================================================================================
+
+Q81. What must be verified in Base Class Testing?
+A) Core functionality and contracts that derived classes inherit and must maintain
+B) Only syntax
+C) Only documentation
+D) Nothing
+
+Answer: A
+Explanation: Base Class Testing verifies core functionality and contracts that derived classes inherit and must maintain.
+
+Q82. What is the Liskov Substitution Principle?
+A) Always create new classes
+B) Never substitute classes
+C) Derived classes can replace base classes without altering program correctness
+D) No substitution allowed
+
+Answer: C
+Explanation: Liskov Substitution Principle ensures derived classes can replace base classes without altering program correctness.
+
+Q83. What should be validated in interface compliance?
+A) Only one implementation
+B) No validation needed
+C) All implementations satisfy interface contracts consistently
+D) Nothing
+
+Answer: C
+Explanation: Validate that all implementations satisfy interface contracts consistently.
+
+Q84. How should message flow be verified?
+A) Not verified
+B) No verification
+C) Test correct sequence of method calls between collaborating classes
+D) Random testing
+
+Answer: C
+Explanation: Verify the correct sequence of method calls between collaborating classes.
+
+Q85. What tool helps map interaction paths?
+A) Random diagrams
+B) No tools needed
+C) UML sequence diagrams
+D) Flowcharts only
+
+Answer: C
+Explanation: Use UML sequence diagrams to map and test interaction paths between collaborating objects.
+
+================================================================================
+SECTION 15: TEST AUTOMATION FRAMEWORKS FOR OO
+================================================================================
+
+Q86. What is Selenium used for?
+A) Database testing
+B) API testing only
+C) Cross-browser web automation for comprehensive UI testing
+D) Mobile testing only
+
+Answer: C
+Explanation: Selenium provides cross-browser web automation for comprehensive UI testing across platforms.
+
+Q87. What is a key feature of Cypress?
+A) Modern JavaScript framework with real-time debugging and fast test execution
+B) No browser support
+C) Backend only
+D) No debugging
+
+Answer: A
+Explanation: Cypress is a modern JavaScript framework with real-time debugging and fast test execution.
+
+Q88. What is Playwright known for?
+A) Single browser only
+B) No automation
+C) Multi-browser automation with powerful API for complex test scenarios
+D) Manual testing only
+
+Answer: C
+Explanation: Playwright provides multi-browser automation with a powerful API for complex test scenarios.
+
+Q89. What does Katalon provide?
+A) No testing capabilities
+B) Only web testing
+C) Only mobile testing
+D) All-in-one platform combining web, mobile, and API testing capabilities
+
+Answer: D
+Explanation: Katalon is an all-in-one platform combining web, mobile, and API testing capabilities.
+
+Q90. What design pattern is important for OO test automation?
+A) Page Object Model and Factory patterns
+B) No patterns needed
+C) Only inheritance
+D) Random patterns
+
+Answer: A
+Explanation: Implement Page Object Model and Factory patterns for test code organization.
+
+================================================================================
+SECTION 16: AI/ML IN OO TESTING
+================================================================================
+
+Q91. What do Self-Healing Frameworks do?
+A) Require more maintenance
+B) AI automatically detects and adapts to UI changes, reducing test maintenance
+C) Break tests
+D) Nothing
+
+Answer: B
+Explanation: Self-Healing Frameworks use AI to automatically detect and adapt to UI changes, reducing test maintenance.
+
+Q92. How does AI help with Test Generation?
+A) Eliminates testing
+B) AI generates test cases based on code analysis and historical data
+C) No help
+D) Only manual generation
+
+Answer: B
+Explanation: AI generates test cases based on code analysis and historical data.
+
+Q93. What is Predictive Regression?
+A) Random testing
+B) No prediction
+C) Test everything always
+D) ML models predict which tests are most likely to fail based on code changes
+
+Answer: D
+Explanation: ML models predict which tests are most likely to fail based on code changes.
+
+Q94. What is Intelligent Test Selection?
+A) Random selection
+B) Optimize test execution by running only relevant tests for each build
+C) No selection
+D) Run all tests always
+
+Answer: B
+Explanation: Optimize test execution by running only relevant tests for each build.
+
+Q95. What does Anomaly Detection do?
+A) Ignore patterns
+B) Nothing
+C) Identify unexpected behavior patterns in test results automatically
+D) Create anomalies
+
+Answer: C
+Explanation: Identify unexpected behavior patterns in test results automatically.
+
+================================================================================
+SECTION 17: CI/CD & SHIFT-LEFT/RIGHT (Arfan Basha Shaik)
+================================================================================
+
+Q96. What is Shift-Left Testing?
+A) Only production testing
+B) Move testing to the end
+C) No testing
+D) Move testing earlier in development cycle with unit tests and static analysis
+
+Answer: D
+Explanation: Shift-Left Testing moves testing earlier in the development cycle, running unit tests and static analysis immediately after code commit.
+
+Q97. What is included in Shift-Left?
+A) Only production tests
+B) Manual testing only
+C) No automation
+D) Unit testing in development, code review automation, early security scanning
+
+Answer: D
+Explanation: Shift-Left includes unit testing in development, code review automation, and early security scanning.
+
+Q98. What is Shift-Right Testing?
+A) Pre-development testing
+B) Extend testing into production with monitoring and production tests
+C) No production testing
+D) Early development only
+
+Answer: B
+Explanation: Shift-Right Testing extends testing into production, monitoring live systems to validate real-world behavior.
+
+Q99. What is included in Shift-Right?
+A) No monitoring
+B) Development testing only
+C) Production monitoring, canary deployments, synthetic transactions
+D) Only unit tests
+
+Answer: C
+Explanation: Shift-Right includes production monitoring, canary deployments, and synthetic transactions.
+
+Q100. What happens in a typical CI/CD pipeline for OO systems?
+A) Code Commit → Build & Unit Tests → Integration Tests → Deploy to Staging → Production Release
+B) No automation
+C) No testing
+D) Manual deployment only
+
+Answer: A
+Explanation: CI/CD pipeline includes: Code Commit → Build & Unit Tests → Integration Tests → Deploy to Staging → Production Release.
+
+================================================================================
+SECTION 18: REGRESSION TESTING IN OO (John Philip Clark Sims)
+================================================================================
+
+Q101. What is Regression Testing?
+A) Running previously passed tests to ensure new changes haven't caused problems
+B) Testing new features only
+C) One-time testing
+D) No retesting
+
+Answer: A
+Explanation: Regression Testing involves running previously passed tests to ensure new changes have not caused problems elsewhere in the system.
+
+Q102. Why is regression testing important?
+A) Waste of time
+B) Only for large projects
+C) Catches unintended side effects from changes and reduces cost of fixing defects
+D) Not important
+
+Answer: C
+Explanation: Regression testing catches unintended side effects from changes, ensures stability, and reduces the cost of fixing defects via early detection.
+
+Q103. What OO feature is useful for regression testing?
+A) Encapsulation
+B) Dynamic Binding
+C) Polymorphism
+D) Inheritance
+
+Answer: D
+Explanation: Inheritance is useful for regression testing as it helps track which tests need to be re-run when a change is made to a class.
+
+Q104. How does inheritance help with regression testing?
+A) Makes testing harder
+B) Can be used to easily determine which tests need to be re-run and enables test case reduction
+C) No help
+D) No relationship
+
+Answer: B
+Explanation: Inheritance can be used to easily determine which tests need to be re-run when a change is made to a class, enabling test case reduction and prioritization.
+
+Q105. How does OO regression testing differ from conventional?
+A) More complex always
+B) Varies little from conventional, but test case selection uses class inheritance
+C) Completely different
+D) No difference at all
+
+Answer: B
+Explanation: Generally, regression testing for OO systems varies little from conventional, but test case selection and prioritization make use of class inheritance.
+
+================================================================================
+SECTION 19: ACCEPTANCE & QA (Kasi Rama Rao Sripalasetty)
+================================================================================
+
+Q106. What does Quality Assurance focus on in OO systems?
+A) Hardware only
+B) Documentation only
+C) Only code
+D) Testing both data integrity within objects and correct collaboration between them
+
+Answer: D
+Explanation: QA must guarantee both data integrity within objects and correct collaboration between them.
+
+Q107. What does Black-Box Testing treat classes as?
+A) Open systems
+B) Sealed contracts, testing based purely on public interface and specification
+C) Transparent systems
+D) Random systems
+
+Answer: B
+Explanation: Black-box testing treats the class as a sealed contract, testing based purely on the public interface and specification without knowledge of internal implementation.
+
+Q108. What are focus areas for Black-Box Testing?
+A) Functional correctness, interface-level errors, expected vs. actual behavior
+B) Code implementation
+C) Internal structure
+D) Private methods
+
+Answer: A
+Explanation: Focus areas include functional correctness, interface-level errors, and expected vs. actual behavior.
+
+Q109. What does White-Box Testing do?
+A) Leverages knowledge of source code to examine internal structure and logic paths
+B) Only tests interfaces
+C) Ignores internal structure
+D) No code access
+
+Answer: A
+Explanation: White-box testing leverages knowledge of source code to examine internal structure and logic paths.
+
+Q110. What are focus areas for White-Box Testing?
+A) Only interfaces
+B) Documentation
+C) User interface only
+D) Path coverage, conditional branches, loop execution, internal data integrity
+
+Answer: D
+Explanation: Focus areas include path coverage through methods, all conditional branches, loop execution paths, and internal data integrity.
+
+================================================================================
+SECTION 20: STATE-BASED TESTING & FSM
+================================================================================
+
+Q111. Why is state-based testing important in OO?
+A) Objects are stateful; same method call produces different results based on state
+B) Not important
+C) Objects have no state
+D) State never changes
+
+Answer: A
+Explanation: Objects in OO systems are stateful. The same method call produces different results depending on the current values of private attributes.
+
+Q112. What is an example of state-dependent behavior?
+A) No state dependency
+B) Withdrawal method behaves differently based on account state (Active, Overdrawn, Locked)
+C) Always same behavior
+D) Static methods
+
+Answer: B
+Explanation: A withdrawal method behaves differently based on account state—Active, Overdrawn, or Locked.
+
+Q113. What do Statecharts define?
+A) Only documentation
+B) States (valid object conditions), Events (triggers for change), Transitions (paths between states)
+C) Only code
+D) Nothing
+
+Answer: B
+Explanation: Statecharts define States (valid object conditions), Events (triggers for change), and Transitions (paths between states).
+
+Q114. What is Transition Coverage?
+A) Test every possible state transition to ensure legal moves are allowed
+B) No coverage
+C) One transition only
+D) Random testing
+
+Answer: A
+Explanation: Transition Coverage tests every possible state transition to ensure legal moves are allowed and illegal ones are blocked.
+
+Q115. What is State Path Coverage?
+A) One path only
+B) Test sequences of actions that exercise complex object behavior across multiple state changes
+C) Random paths
+D) No paths
+
+Answer: B
+Explanation: State Path Coverage tests sequences of actions that exercise complex object behavior across multiple state changes.
+
+Q116. What is Guard Condition Testing?
+A) No conditions
+B) One condition only
+C) Validate that conditional logic protecting transitions works correctly under all scenarios
+D) Random testing
+
+Answer: C
+Explanation: Guard Condition Testing validates that conditional logic protecting transitions works correctly under all scenarios.
+
+================================================================================
+SECTION 21: USER ACCEPTANCE TESTING (UAT)
+================================================================================
+
+Q117. What does UAT validate?
+A) Code syntax only
+B) Individual classes
+C) Integrated system against end-to-end business workflows
+D) Documentation
+
+Answer: C
+Explanation: UAT validates the integrated system against end-to-end business workflows.
+
+Q118. Where are UAT test scenarios derived from?
+A) Developer preferences
+B) Use Cases that simulate real user actions
+C) No derivation
+D) Random ideas
+
+Answer: B
+Explanation: Test scenarios are derived directly from Use Cases and simulate real user actions.
+
+Q119. What does UAT require?
+A) No collaboration
+B) Simple single-class testing
+C) Complex inter-object collaboration to succeed
+D) Only unit tests
+
+Answer: C
+Explanation: UAT requires complex inter-object collaboration to succeed.
+
+Q120. Who provides final authority on acceptance?
+A) Testers only
+B) Managers only
+C) End users—Subject Matter Experts and clients
+D) Developers only
+
+Answer: C
+Explanation: End users—Subject Matter Experts and clients—provide the final authority on acceptance.
+
+Q121. What does UAT provide formal approval for?
+A) Documentation
+B) Code completion only
+C) That the software solution truly meets the business need and delivers measurable value
+D) Design only
+
+Answer: C
+Explanation: UAT provides formal sign-off, confirming that the software solution truly meets the business need and delivers measurable value.
+
+================================================================================
+SECTION 22: QUALITY METRICS
+================================================================================
+
+Q122. What does Defect Density (DD) measure?
+A) Number of testers
+B) Development time
+C) Number of features
+D) Total defects per thousand lines of code
+
+Answer: D
+Explanation: Defect Density measures total defects per thousand lines of code (KLOC).
+
+Q123. What does DD help identify?
+A) High-risk areas; complex classes typically exhibit higher density
+B) Budget
+C) Project timeline
+D) Developer names
+
+Answer: A
+Explanation: DD identifies high-risk areas by measuring defects per KLOC; complex classes typically exhibit higher density.
+
+Q124. What does Defect Removal Efficiency (DRE) measure?
+A) Team's ability to catch bugs before production
+B) Project cost
+C) Number of developers
+D) Lines of code
+
+Answer: A
+Explanation: DRE measures your team's ability to catch bugs before production.
+
+Q125. What is a typical DRE target for mission-critical systems?
+A) 50-60%
+B) 20-30%
+C) 100% always
+D) 85-95%
+
+Answer: D
+Explanation: Industry targets typically aim for 85-95% DRE in mission-critical systems.
+
+Q126. What does Mean Time To Detect (MTTD) measure?
+A) Testing time
+B) Deployment time
+C) Average time taken to detect a defect
+D) Development time
+
+Answer: C
+Explanation: MTTD measures average time taken to detect a defect after it has been introduced.
+
+Q127. What does Mean Time To Repair (MTTR) measure?
+A) Deployment time
+B) Detection time
+C) Average time taken to fix a defect after it has been detected
+D) Development time
+
+Answer: C
+Explanation: MTTR measures average time taken to fix a defect after it has been detected.
+
+Q128. What do faster MTTD and MTTR indicate?
+A) Reduced production incidents and improved customer satisfaction
+B) Worse performance
+C) More bugs
+D) No difference
+
+Answer: A
+Explanation: Faster MTTD and MTTR reduce production incidents and improve customer satisfaction.
+
+================================================================================
+SECTION 23: EMERGING TRENDS & MODEL-BASED TESTING
+================================================================================
+
+Q129. What is Model-Based Testing (MBT)?
+A) Automatically generates test cases from formal behavioral models like UML Statecharts
+B) No models used
+C) Random testing
+D) Manual testing only
+
+Answer: A
+Explanation: Model-Based Testing automatically generates test cases from formal behavioral models like UML Statecharts.
+
+Q130. Why is MBT powerful for OO systems?
+A) Test coverage directly aligns with design specifications
+B) No benefit
+C) Random benefit
+D) Not powerful
+
+Answer: A
+Explanation: MBT is particularly powerful for OO systems where test coverage directly aligns with design specifications.
+
+Q131. What do AI-Driven Test Generation tools do?
+A) Nothing
+B) Manual coding only
+C) Read user stories and requirements, then generate executable test scripts
+D) Only documentation
+
+Answer: C
+Explanation: Natural language processing tools read user stories and business requirements, then generate executable test scripts.
+
+Q132. What does Automated UAT for AI/IoT validate?
+A) Nothing new
+B) Only UI
+C) For AI: prediction accuracy and ethical compliance; For IoT: high-volume data streams
+D) Only logic
+
+Answer: C
+Explanation: Traditional UAT validates logic; modern UAT for AI validates prediction accuracy and ethical compliance, while IoT testing automates high-volume data streams.
+
+================================================================================
+SECTION 24: KEY TAKEAWAYS & COMPREHENSIVE UNDERSTANDING
+================================================================================
+
+Q133. Why do metrics matter in OO testing?
+A) Not important
+B) Only for reports
+C) Defect density and DRE quantify quality and guide continuous improvement
+D) No value
+
+Answer: C
+Explanation: Metrics matter because defect density and DRE quantify quality and guide continuous improvement initiatives.
+
+Q134. What does "Speed Counts" refer to?
+A) Deployment speed only
+B) MTTD and MTTR reflect process maturity; invest in detection and resolution automation
+C) Network speed
+D) Coding speed
+
+Answer: B
+Explanation: MTTD and MTTR reflect process maturity. Invest in detection and resolution automation.
+
+Q135. Why should teams embrace automation?
+A) Model-based and AI-driven testing amplify team capacity and reduce manual effort
+B) No benefits
+C) Not necessary
+D) Makes work harder
+
+Answer: A
+Explanation: Model-based and AI-driven testing amplify team capacity and reduce manual effort, freeing engineers for complex problem-solving.
+
+Q136. How should QA practices evolve?
+A) Stay the same
+B) Become simpler
+C) As software systems grow more complex, QA practices must adapt to validate new dimensions
+D) Eliminate testing
+
+Answer: C
+Explanation: As software systems grow more complex (AI, IoT, distributed), QA practices must adapt to validate new dimensions of quality.
+
+Q137. What is the overall goal of OOST?
+A) Eliminate testing
+B) Ensure reliable, maintainable, and robust object-oriented systems through systematic testing
+C) Speed up development only
+D) Find all bugs
+
+Answer: B
+Explanation: The overall goal is to ensure reliable, maintainable, and robust object-oriented systems through systematic testing at all levels.
+
+================================================================================
+END OF GROUP 7 QUESTIONS
+Total Questions: 137
+================================================================================

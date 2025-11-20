@@ -1,0 +1,11 @@
+# Large files
+*.pdf
+*.pptx
+
+# Original text files (keeping only QA files)
+group5.txt
+group6.txt
+Group7.txt
+group8.txt
+overview.txt
+QA.txt
